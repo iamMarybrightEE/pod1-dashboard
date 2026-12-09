@@ -40,12 +40,24 @@
           "mae": 11.13,
           "rmse": 14.01,
           "mape_pct": 20.4
+        },
+        "ensemble": {
+          "mae": 8.72,
+          "rmse": 11.13,
+          "mape_pct": 15.9
         }
       },
       "best_baseline": "last8",
       "nbglm_vs_best_baseline": {
         "mean_abs_error_difference": 0.7,
         "wilcoxon_p_by_origin": 0.3594
+      },
+      "ensemble_weights_last_origin": {
+        "last4": 0.185,
+        "last8": 0.231,
+        "wardmean": 0.22,
+        "nbglm": 0.191,
+        "gbm": 0.174
       },
       "interval_80_coverage": 0.649,
       "spike": {
@@ -374,12 +386,24 @@
           "mae": 9.44,
           "rmse": 12.19,
           "mape_pct": 24.7
+        },
+        "ensemble": {
+          "mae": 7.9,
+          "rmse": 10.0,
+          "mape_pct": 21.2
         }
       },
       "best_baseline": "last8",
       "nbglm_vs_best_baseline": {
         "mean_abs_error_difference": -0.38,
         "wilcoxon_p_by_origin": 0.0977
+      },
+      "ensemble_weights_last_origin": {
+        "last4": 0.184,
+        "last8": 0.217,
+        "wardmean": 0.209,
+        "nbglm": 0.222,
+        "gbm": 0.168
       },
       "interval_80_coverage": 0.778,
       "spike": {
@@ -668,5 +692,5 @@
       }
     ]
   },
-  "ml_decision": "Two models were trained and validated on a rolling-origin back-test (225 ward forecasts, no look-ahead): a negative-binomial GLM (MAE 9.68) and gradient boosting (MAE 11.13). None beats the simple baseline (last8, MAE 8.98) by the 5% margin set in advance, so no learned model is claimed as an improvement; the GLM is kept for what the baseline cannot give, an 80% range and a spike probability. The brief accepts ML where it adds predictive value; here it does not yet, and the back-test reruns as data accrues."
+  "ml_decision": "Two models were trained and validated on a rolling-origin back-test (225 ward forecasts, no look-ahead): a negative-binomial GLM (MAE 9.68) and gradient boosting (MAE 11.13). An ensemble that weights all five methods by their past error (weights from earlier origins only) reached MAE 8.72. None beats the simple baseline (last8, MAE 8.98) by the 5% margin set in advance, so no learned model is claimed as an improvement; the GLM is kept for what the baseline cannot give, an 80% range and a spike probability. The brief accepts ML where it adds predictive value; here it does not yet, and the back-test reruns as data accrues."
 }
