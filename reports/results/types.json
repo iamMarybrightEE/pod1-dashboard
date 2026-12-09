@@ -1,0 +1,1289 @@
+{
+  "method": "consensus k-means, 500 x 90% subsamples, average-linkage on co-association",
+  "features": {
+    "log_eviction_rate": "Eviction orders per 1,000 renters (log)",
+    "renterneed": "Tenants in core housing need (%)",
+    "loneparent": "Lone-parent households (%)",
+    "unemployment": "Unemployment rate (%)",
+    "crowded": "Crowded (not suitable) households (%)",
+    "refugees": "Immigrants admitted as refugees (% of pop.)",
+    "black": "Black (%)",
+    "rentburden": "Tenants paying 30%+ of income (%)",
+    "subsidized": "Tenants in subsidised housing (%)",
+    "highrise": "Apartments in 5+ storey buildings (%)",
+    "midbuild": "Dwellings built 1961-1980 (%)"
+  },
+  "k_search": [
+    {
+      "k": 3,
+      "mean_ari": 0.801,
+      "sd_ari": 0.19,
+      "silhouette": 0.217,
+      "min_confidence": 0.448
+    },
+    {
+      "k": 4,
+      "mean_ari": 0.833,
+      "sd_ari": 0.13,
+      "silhouette": 0.203,
+      "min_confidence": 0.485
+    },
+    {
+      "k": 5,
+      "mean_ari": 0.735,
+      "sd_ari": 0.153,
+      "silhouette": 0.208,
+      "min_confidence": 0.442
+    },
+    {
+      "k": 6,
+      "mean_ari": 0.619,
+      "sd_ari": 0.116,
+      "silhouette": 0.185,
+      "min_confidence": 0.243
+    },
+    {
+      "k": 7,
+      "mean_ari": 0.573,
+      "sd_ari": 0.091,
+      "silhouette": 0.161,
+      "min_confidence": 0.375
+    }
+  ],
+  "chosen_k": 4,
+  "mean_ari": 0.833,
+  "sd_ari": 0.13,
+  "weakly_assigned": 8,
+  "types": [
+    {
+      "type": 0,
+      "name": "High vulnerability, high eviction",
+      "neighbourhoods": 27,
+      "eviction_rate": 39.2,
+      "renters": 109830,
+      "profile_z": {
+        "log_eviction_rate": 1.14,
+        "renterneed": 0.89,
+        "loneparent": 1.35,
+        "unemployment": 1.32,
+        "crowded": 1.5,
+        "refugees": 1.37,
+        "black": 1.6,
+        "rentburden": -1.0,
+        "subsidized": 0.89,
+        "highrise": 0.53,
+        "midbuild": 0.81
+      },
+      "examples": [
+        "North St. James Town",
+        "Thorncliffe Park",
+        "York University Heights",
+        "Fenside-Parkwoods",
+        "Mount Olive-Silverstone-Jamestown",
+        "Weston"
+      ]
+    },
+    {
+      "type": 1,
+      "name": "Tower-era rental, above-average eviction",
+      "neighbourhoods": 48,
+      "eviction_rate": 25.4,
+      "renters": 140025,
+      "profile_z": {
+        "log_eviction_rate": 0.32,
+        "renterneed": 0.46,
+        "loneparent": 0.36,
+        "unemployment": 0.39,
+        "crowded": 0.22,
+        "refugees": 0.4,
+        "black": 0.04,
+        "rentburden": -0.34,
+        "subsidized": 0.02,
+        "highrise": -0.33,
+        "midbuild": 0.57
+      },
+      "examples": [
+        "South Parkdale",
+        "Westminster-Branson",
+        "Don Valley Village",
+        "Englemount-Lawrence",
+        "Newtonbrook West",
+        "Tam O'Shanter-Sullivan"
+      ]
+    },
+    {
+      "type": 3,
+      "name": "Lower vulnerability, near-average eviction",
+      "neighbourhoods": 51,
+      "eviction_rate": 17.3,
+      "renters": 156625,
+      "profile_z": {
+        "log_eviction_rate": -0.46,
+        "renterneed": -0.28,
+        "loneparent": -0.53,
+        "unemployment": -0.65,
+        "crowded": -0.79,
+        "refugees": -0.77,
+        "black": -0.61,
+        "rentburden": 0.25,
+        "subsidized": -0.16,
+        "highrise": -0.63,
+        "midbuild": -0.56
+      },
+      "examples": [
+        "Moss Park",
+        "High Park North",
+        "Kensington-Chinatown",
+        "South Riverdale",
+        "Junction-Wallace Emerson",
+        "Banbury-Don Mills"
+      ]
+    },
+    {
+      "type": 2,
+      "name": "Condo core: high rent burden, low eviction",
+      "neighbourhoods": 23,
+      "eviction_rate": 13.0,
+      "renters": 145665,
+      "profile_z": {
+        "log_eviction_rate": -1.0,
+        "renterneed": -1.4,
+        "loneparent": -1.16,
+        "unemployment": -0.91,
+        "crowded": -0.46,
+        "refugees": -0.73,
+        "black": -0.62,
+        "rentburden": 1.33,
+        "subsidized": -0.71,
+        "highrise": 1.47,
+        "midbuild": -0.91
+      },
+      "examples": [
+        "St Lawrence-East Bayfront-The Islands",
+        "Church-Wellesley",
+        "Wellington Place",
+        "Harbourfront-CityPlace",
+        "Annex",
+        "South Eglinton-Davisville"
+      ]
+    }
+  ],
+  "members": [
+    {
+      "zone": "001",
+      "name": "West Humber-Clairville",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.93
+    },
+    {
+      "zone": "002",
+      "name": "Mount Olive-Silverstone-Jamestown",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.912
+    },
+    {
+      "zone": "003",
+      "name": "Thistletown-Beaumond Heights",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.825
+    },
+    {
+      "zone": "004",
+      "name": "Rexdale-Kipling",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.911
+    },
+    {
+      "zone": "005",
+      "name": "Elms-Old Rexdale",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.912
+    },
+    {
+      "zone": "006",
+      "name": "Kingsview Village-The Westway",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.913
+    },
+    {
+      "zone": "007",
+      "name": "Willowridge-Martingrove-Richview",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.931
+    },
+    {
+      "zone": "008",
+      "name": "Humber Heights-Westmount",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.925
+    },
+    {
+      "zone": "009",
+      "name": "Edenbridge-Humber Valley",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.78
+    },
+    {
+      "zone": "011",
+      "name": "Eringate-Centennial-West Deane",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.904
+    },
+    {
+      "zone": "012",
+      "name": "Markland Wood",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.927
+    },
+    {
+      "zone": "013",
+      "name": "Etobicoke West Mall",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.921
+    },
+    {
+      "zone": "016",
+      "name": "Stonegate-Queensway",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.913
+    },
+    {
+      "zone": "018",
+      "name": "New Toronto",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.85
+    },
+    {
+      "zone": "019",
+      "name": "Long Branch",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.912
+    },
+    {
+      "zone": "020",
+      "name": "Alderwood",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.916
+    },
+    {
+      "zone": "021",
+      "name": "Humber Summit",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.917
+    },
+    {
+      "zone": "022",
+      "name": "Humbermede",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.911
+    },
+    {
+      "zone": "024",
+      "name": "Black Creek",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.91
+    },
+    {
+      "zone": "025",
+      "name": "Glenfield-Jane Heights",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.911
+    },
+    {
+      "zone": "027",
+      "name": "York University Heights",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.841
+    },
+    {
+      "zone": "028",
+      "name": "Rustic",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.91
+    },
+    {
+      "zone": "029",
+      "name": "Maple Leaf",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.932
+    },
+    {
+      "zone": "030",
+      "name": "Brookhaven-Amesbury",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.911
+    },
+    {
+      "zone": "031",
+      "name": "Yorkdale-Glen Park",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.875
+    },
+    {
+      "zone": "032",
+      "name": "Englemount-Lawrence",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.891
+    },
+    {
+      "zone": "033",
+      "name": "Clanton Park",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.912
+    },
+    {
+      "zone": "034",
+      "name": "Bathurst Manor",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.64
+    },
+    {
+      "zone": "035",
+      "name": "Westminster-Branson",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.931
+    },
+    {
+      "zone": "036",
+      "name": "Newtonbrook West",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.929
+    },
+    {
+      "zone": "037",
+      "name": "Willowdale West",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.994
+    },
+    {
+      "zone": "038",
+      "name": "Lansing-Westgate",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.929
+    },
+    {
+      "zone": "039",
+      "name": "Bedford Park-Nortown",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.915
+    },
+    {
+      "zone": "040",
+      "name": "St.Andrew-Windfields",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.914
+    },
+    {
+      "zone": "042",
+      "name": "Banbury-Don Mills",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.827
+    },
+    {
+      "zone": "043",
+      "name": "Victoria Village",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.825
+    },
+    {
+      "zone": "044",
+      "name": "Flemingdon Park",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.902
+    },
+    {
+      "zone": "046",
+      "name": "Pleasant View",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.928
+    },
+    {
+      "zone": "047",
+      "name": "Don Valley Village",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.93
+    },
+    {
+      "zone": "048",
+      "name": "Hillcrest Village",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.878
+    },
+    {
+      "zone": "049",
+      "name": "Bayview Woods-Steeles",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.785
+    },
+    {
+      "zone": "050",
+      "name": "Newtonbrook East",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.842
+    },
+    {
+      "zone": "052",
+      "name": "Bayview Village",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.995
+    },
+    {
+      "zone": "053",
+      "name": "Henry Farm",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.995
+    },
+    {
+      "zone": "054",
+      "name": "O`Connor Parkview",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.931
+    },
+    {
+      "zone": "055",
+      "name": "Thorncliffe Park",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.901
+    },
+    {
+      "zone": "056",
+      "name": "Leaside-Bennington",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.912
+    },
+    {
+      "zone": "057",
+      "name": "Broadview North",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.929
+    },
+    {
+      "zone": "058",
+      "name": "Old East York",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.913
+    },
+    {
+      "zone": "059",
+      "name": "Danforth-East York",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.913
+    },
+    {
+      "zone": "060",
+      "name": "Woodbine-Lumsden",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.91
+    },
+    {
+      "zone": "061",
+      "name": "Taylor Massey",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.835
+    },
+    {
+      "zone": "062",
+      "name": "East End Danforth",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.911
+    },
+    {
+      "zone": "063",
+      "name": "The Beaches",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.91
+    },
+    {
+      "zone": "064",
+      "name": "Woodbine Corridor",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.913
+    },
+    {
+      "zone": "065",
+      "name": "Greenwood-Coxwell",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.919
+    },
+    {
+      "zone": "066",
+      "name": "Danforth",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.917
+    },
+    {
+      "zone": "067",
+      "name": "Playter Estates-Danforth",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.915
+    },
+    {
+      "zone": "068",
+      "name": "North Riverdale",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.912
+    },
+    {
+      "zone": "069",
+      "name": "Blake-Jones",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.594
+    },
+    {
+      "zone": "070",
+      "name": "South Riverdale",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.917
+    },
+    {
+      "zone": "071",
+      "name": "Cabbagetown-South St. James Town",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.909
+    },
+    {
+      "zone": "072",
+      "name": "Regent Park",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.814
+    },
+    {
+      "zone": "073",
+      "name": "Moss Park",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.496
+    },
+    {
+      "zone": "074",
+      "name": "North St. James Town",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.768
+    },
+    {
+      "zone": "078",
+      "name": "Kensington-Chinatown",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.553
+    },
+    {
+      "zone": "079",
+      "name": "University",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.826
+    },
+    {
+      "zone": "080",
+      "name": "Palmerston-Little Italy",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.903
+    },
+    {
+      "zone": "081",
+      "name": "Trinity-Bellwoods",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.91
+    },
+    {
+      "zone": "083",
+      "name": "Dufferin Grove",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.914
+    },
+    {
+      "zone": "084",
+      "name": "Little Portugal",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.64
+    },
+    {
+      "zone": "085",
+      "name": "South Parkdale",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.921
+    },
+    {
+      "zone": "086",
+      "name": "Roncesvalles",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.915
+    },
+    {
+      "zone": "087",
+      "name": "High Park-Swansea",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.91
+    },
+    {
+      "zone": "088",
+      "name": "High Park North",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.688
+    },
+    {
+      "zone": "090",
+      "name": "Junction Area",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.916
+    },
+    {
+      "zone": "091",
+      "name": "Weston-Pelham Park",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.889
+    },
+    {
+      "zone": "092",
+      "name": "Corso Italia-Davenport",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.914
+    },
+    {
+      "zone": "094",
+      "name": "Wychwood",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.915
+    },
+    {
+      "zone": "095",
+      "name": "Annex",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.986
+    },
+    {
+      "zone": "096",
+      "name": "Casa Loma",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.994
+    },
+    {
+      "zone": "097",
+      "name": "Yonge-St. Clair",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.993
+    },
+    {
+      "zone": "098",
+      "name": "Rosedale-Moore Park",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.971
+    },
+    {
+      "zone": "099",
+      "name": "Mount Pleasant East",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.908
+    },
+    {
+      "zone": "100",
+      "name": "Yonge-Eglinton",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.83
+    },
+    {
+      "zone": "101",
+      "name": "Forest Hill South",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.788
+    },
+    {
+      "zone": "102",
+      "name": "Forest Hill North",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.841
+    },
+    {
+      "zone": "103",
+      "name": "Lawrence Park South",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.905
+    },
+    {
+      "zone": "105",
+      "name": "Lawrence Park North",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.91
+    },
+    {
+      "zone": "106",
+      "name": "Humewood-Cedarvale",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.916
+    },
+    {
+      "zone": "107",
+      "name": "Oakwood Village",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.733
+    },
+    {
+      "zone": "108",
+      "name": "Briar Hill-Belgravia",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.929
+    },
+    {
+      "zone": "109",
+      "name": "Caledonia-Fairbank",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.723
+    },
+    {
+      "zone": "110",
+      "name": "Keelesdale-Eglinton West",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.915
+    },
+    {
+      "zone": "111",
+      "name": "Rockcliffe-Smythe",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.913
+    },
+    {
+      "zone": "112",
+      "name": "Beechborough-Greenbrook",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.911
+    },
+    {
+      "zone": "113",
+      "name": "Weston",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.91
+    },
+    {
+      "zone": "114",
+      "name": "Lambton Baby Point",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.604
+    },
+    {
+      "zone": "115",
+      "name": "Mount Dennis",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.912
+    },
+    {
+      "zone": "116",
+      "name": "Steeles",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.933
+    },
+    {
+      "zone": "118",
+      "name": "Tam O'Shanter-Sullivan",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.93
+    },
+    {
+      "zone": "119",
+      "name": "Wexford/Maryvale",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.93
+    },
+    {
+      "zone": "120",
+      "name": "Clairlea-Birchmount",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.933
+    },
+    {
+      "zone": "121",
+      "name": "Oakridge",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.916
+    },
+    {
+      "zone": "122",
+      "name": "Birchcliffe-Cliffside",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.909
+    },
+    {
+      "zone": "123",
+      "name": "Cliffcrest",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.934
+    },
+    {
+      "zone": "124",
+      "name": "Kennedy Park",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.805
+    },
+    {
+      "zone": "125",
+      "name": "Ionview",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.811
+    },
+    {
+      "zone": "126",
+      "name": "Dorset Park",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.927
+    },
+    {
+      "zone": "128",
+      "name": "Agincourt South-Malvern West",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.878
+    },
+    {
+      "zone": "129",
+      "name": "Agincourt North",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.931
+    },
+    {
+      "zone": "135",
+      "name": "Morningside",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.883
+    },
+    {
+      "zone": "136",
+      "name": "West Hill",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.915
+    },
+    {
+      "zone": "138",
+      "name": "Eglinton East",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.917
+    },
+    {
+      "zone": "139",
+      "name": "Scarborough Village",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.917
+    },
+    {
+      "zone": "141",
+      "name": "Golfdale-Cedarbrae-Woburn",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.805
+    },
+    {
+      "zone": "142",
+      "name": "Woburn North",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.88
+    },
+    {
+      "zone": "143",
+      "name": "West Rouge",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.764
+    },
+    {
+      "zone": "144",
+      "name": "Morningside Heights",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.833
+    },
+    {
+      "zone": "145",
+      "name": "Malvern West",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.702
+    },
+    {
+      "zone": "146",
+      "name": "Malvern East",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.485
+    },
+    {
+      "zone": "147",
+      "name": "L'Amoreaux West",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.921
+    },
+    {
+      "zone": "148",
+      "name": "East L'Amoreaux",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.882
+    },
+    {
+      "zone": "149",
+      "name": "Parkwoods-O'Connor Hills",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.932
+    },
+    {
+      "zone": "150",
+      "name": "Fenside-Parkwoods",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.734
+    },
+    {
+      "zone": "151",
+      "name": "Yonge-Doris",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.994
+    },
+    {
+      "zone": "152",
+      "name": "East Willowdale",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.915
+    },
+    {
+      "zone": "153",
+      "name": "Avondale",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.996
+    },
+    {
+      "zone": "154",
+      "name": "Oakdale-Beverley Heights",
+      "type": 0,
+      "type_name": "High vulnerability, high eviction",
+      "confidence": 0.909
+    },
+    {
+      "zone": "155",
+      "name": "Downsview",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.93
+    },
+    {
+      "zone": "156",
+      "name": "Bendale-Glen Andrew",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.927
+    },
+    {
+      "zone": "157",
+      "name": "Bendale South",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.932
+    },
+    {
+      "zone": "158",
+      "name": "Islington",
+      "type": 1,
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": 0.865
+    },
+    {
+      "zone": "159",
+      "name": "Etobicoke City Centre",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.994
+    },
+    {
+      "zone": "160",
+      "name": "Mimico-Queensway",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.911
+    },
+    {
+      "zone": "161",
+      "name": "Humber Bay Shores",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.994
+    },
+    {
+      "zone": "162",
+      "name": "West Queen West",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.995
+    },
+    {
+      "zone": "163",
+      "name": "Fort York-Liberty Village",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.995
+    },
+    {
+      "zone": "164",
+      "name": "Wellington Place",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.995
+    },
+    {
+      "zone": "165",
+      "name": "Harbourfront-CityPlace",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.994
+    },
+    {
+      "zone": "166",
+      "name": "St Lawrence-East Bayfront-The Islands",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.994
+    },
+    {
+      "zone": "167",
+      "name": "Church-Wellesley",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.994
+    },
+    {
+      "zone": "168",
+      "name": "Downtown Yonge East",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.994
+    },
+    {
+      "zone": "169",
+      "name": "Bay-Cloverhill",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.995
+    },
+    {
+      "zone": "170",
+      "name": "Yonge-Bay Corridor",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.994
+    },
+    {
+      "zone": "171",
+      "name": "Junction-Wallace Emerson",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.91
+    },
+    {
+      "zone": "172",
+      "name": "Dovercourt Village",
+      "type": 3,
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": 0.914
+    },
+    {
+      "zone": "173",
+      "name": "North Toronto",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.995
+    },
+    {
+      "zone": "174",
+      "name": "South Eglinton-Davisville",
+      "type": 2,
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": 0.994
+    },
+    {
+      "zone": "010",
+      "name": "Princess-Rosethorn",
+      "type": 3,
+      "assigned": "nearest centroid (under 1,000 renters)",
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": null
+    },
+    {
+      "zone": "015",
+      "name": "Kingsway South",
+      "type": 2,
+      "assigned": "nearest centroid (under 1,000 renters)",
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": null
+    },
+    {
+      "zone": "023",
+      "name": "Pelmo Park-Humberlea",
+      "type": 1,
+      "assigned": "nearest centroid (under 1,000 renters)",
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": null
+    },
+    {
+      "zone": "041",
+      "name": "Bridle Path-Sunnybrook-York Mills",
+      "type": 2,
+      "assigned": "nearest centroid (under 1,000 renters)",
+      "type_name": "Condo core: high rent burden, low eviction",
+      "confidence": null
+    },
+    {
+      "zone": "089",
+      "name": "Runnymede-Bloor West Village",
+      "type": 3,
+      "assigned": "nearest centroid (under 1,000 renters)",
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": null
+    },
+    {
+      "zone": "130",
+      "name": "Milliken",
+      "type": 1,
+      "assigned": "nearest centroid (under 1,000 renters)",
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": null
+    },
+    {
+      "zone": "133",
+      "name": "Centennial Scarborough",
+      "type": 3,
+      "assigned": "nearest centroid (under 1,000 renters)",
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": null
+    },
+    {
+      "zone": "134",
+      "name": "Highland Creek",
+      "type": 3,
+      "assigned": "nearest centroid (under 1,000 renters)",
+      "type_name": "Lower vulnerability, near-average eviction",
+      "confidence": null
+    },
+    {
+      "zone": "140",
+      "name": "Guildwood",
+      "type": 1,
+      "assigned": "nearest centroid (under 1,000 renters)",
+      "type_name": "Tower-era rental, above-average eviction",
+      "confidence": null
+    }
+  ],
+  "caveat": "A descriptive grouping for planning conversations, not a validated segmentation."
+}

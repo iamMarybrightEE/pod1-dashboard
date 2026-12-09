@@ -1,0 +1,356 @@
+{
+  "window": [
+    "2026-05-01",
+    "2026-08-01"
+  ],
+  "baseline": [
+    "2026-01-02",
+    "2026-05-01"
+  ],
+  "signals": [
+    {
+      "key": "ward_shift",
+      "signal": "A ward's share of the city's eviction orders shifts",
+      "warns_of": "Eviction activity moving into (or out of) a ward, before totals change much",
+      "threshold": "|z| >= 3.1 on concentration_shift (corrected for 25 wards)",
+      "source": "indicator concentration_shift (eviction)",
+      "action": "Look at what changed in the ward: landlords filing, buildings, services",
+      "triggered": [
+        {
+          "place": "ward_01",
+          "name": "Etobicoke North",
+          "ratio": 0.786,
+          "z": -3.87,
+          "direction": "out"
+        },
+        {
+          "place": "ward_15",
+          "name": "Don Valley West",
+          "ratio": 1.318,
+          "z": 3.6,
+          "direction": "in"
+        },
+        {
+          "place": "ward_24",
+          "name": "Scarborough-Guildwood",
+          "ratio": 1.268,
+          "z": 3.57,
+          "direction": "in"
+        }
+      ]
+    },
+    {
+      "key": "sustained_acceleration",
+      "signal": "Eviction orders accelerating two months running",
+      "warns_of": "A sustained rise, not a one-month blip",
+      "threshold": "acceleration z >= 1.96 against the 4 months before, in each of the last 2 months",
+      "source": "indicator acceleration (eviction, monthly)",
+      "action": "Check filings and hearings schedule; alert eviction-prevention partners",
+      "triggered": []
+    },
+    {
+      "key": "vulnerable_high",
+      "signal": "High-vulnerability neighbourhood with an above-city eviction rate",
+      "warns_of": "Where the tenants most exposed to eviction already face it most",
+      "threshold": "vulnerability_index >= +1.0 SD and eviction_rate above the city (not low-confidence)",
+      "source": "indicators vulnerability_index, eviction_rate",
+      "action": "Prioritise for tenant outreach and hearing support",
+      "triggered": [
+        {
+          "place": "024",
+          "name": "Black Creek",
+          "vulnerability": 2.371,
+          "eviction_rate": 49.3
+        },
+        {
+          "place": "002",
+          "name": "Mount Olive-Silverstone-Jamestown",
+          "vulnerability": 2.082,
+          "eviction_rate": 55.9
+        },
+        {
+          "place": "028",
+          "name": "Rustic",
+          "vulnerability": 2.058,
+          "eviction_rate": 25.1
+        },
+        {
+          "place": "115",
+          "name": "Mount Dennis",
+          "vulnerability": 1.913,
+          "eviction_rate": 41.4
+        },
+        {
+          "place": "113",
+          "name": "Weston",
+          "vulnerability": 1.861,
+          "eviction_rate": 64.6
+        },
+        {
+          "place": "025",
+          "name": "Glenfield-Jane Heights",
+          "vulnerability": 1.8,
+          "eviction_rate": 55.4
+        },
+        {
+          "place": "005",
+          "name": "Elms-Old Rexdale",
+          "vulnerability": 1.701,
+          "eviction_rate": 46.2
+        },
+        {
+          "place": "055",
+          "name": "Thorncliffe Park",
+          "vulnerability": 1.669,
+          "eviction_rate": 23.1
+        },
+        {
+          "place": "030",
+          "name": "Brookhaven-Amesbury",
+          "vulnerability": 1.667,
+          "eviction_rate": 40.8
+        },
+        {
+          "place": "006",
+          "name": "Kingsview Village-The Westway",
+          "vulnerability": 1.587,
+          "eviction_rate": 45.6
+        },
+        {
+          "place": "022",
+          "name": "Humbermede",
+          "vulnerability": 1.516,
+          "eviction_rate": 75.2
+        },
+        {
+          "place": "121",
+          "name": "Oakridge",
+          "vulnerability": 1.51,
+          "eviction_rate": 23.6
+        },
+        {
+          "place": "112",
+          "name": "Beechborough-Greenbrook",
+          "vulnerability": 1.451,
+          "eviction_rate": 38.5
+        },
+        {
+          "place": "154",
+          "name": "Oakdale-Beverley Heights",
+          "vulnerability": 1.393,
+          "eviction_rate": 62.8
+        },
+        {
+          "place": "139",
+          "name": "Scarborough Village",
+          "vulnerability": 1.351,
+          "eviction_rate": 35.7
+        },
+        {
+          "place": "044",
+          "name": "Flemingdon Park",
+          "vulnerability": 1.313,
+          "eviction_rate": 25.0
+        },
+        {
+          "place": "138",
+          "name": "Eglinton East",
+          "vulnerability": 1.202,
+          "eviction_rate": 37.6
+        },
+        {
+          "place": "061",
+          "name": "Taylor Massey",
+          "vulnerability": 1.066,
+          "eviction_rate": 33.1
+        },
+        {
+          "place": "136",
+          "name": "West Hill",
+          "vulnerability": 1.042,
+          "eviction_rate": 31.4
+        }
+      ]
+    },
+    {
+      "key": "above_expected",
+      "signal": "More eviction orders than the neighbourhood's census profile predicts",
+      "warns_of": "Something beyond who lives there: specific landlords or buildings",
+      "threshold": "observed / expected >= 1.5 and >= 30 orders (negative binomial model)",
+      "source": "analysis/who.py expected counts",
+      "action": "Look at which buildings and landlords the orders come from",
+      "triggered": [
+        {
+          "place": "060",
+          "name": "Woodbine-Lumsden",
+          "observed": 53,
+          "expected": 20.9,
+          "ratio": 2.53
+        },
+        {
+          "place": "071",
+          "name": "Cabbagetown-South St. James Town",
+          "observed": 97,
+          "expected": 46.7,
+          "ratio": 2.08
+        },
+        {
+          "place": "152",
+          "name": "East Willowdale",
+          "observed": 57,
+          "expected": 27.4,
+          "ratio": 2.08
+        },
+        {
+          "place": "013",
+          "name": "Etobicoke West Mall",
+          "observed": 117,
+          "expected": 59.5,
+          "ratio": 1.97
+        },
+        {
+          "place": "086",
+          "name": "Roncesvalles",
+          "observed": 120,
+          "expected": 65.3,
+          "ratio": 1.84
+        },
+        {
+          "place": "012",
+          "name": "Markland Wood",
+          "observed": 43,
+          "expected": 24.8,
+          "ratio": 1.73
+        },
+        {
+          "place": "157",
+          "name": "Bendale South",
+          "observed": 52,
+          "expected": 30.5,
+          "ratio": 1.7
+        },
+        {
+          "place": "064",
+          "name": "Woodbine Corridor",
+          "observed": 55,
+          "expected": 33.2,
+          "ratio": 1.66
+        },
+        {
+          "place": "035",
+          "name": "Westminster-Branson",
+          "observed": 192,
+          "expected": 120.5,
+          "ratio": 1.59
+        },
+        {
+          "place": "148",
+          "name": "East L'Amoreaux",
+          "observed": 67,
+          "expected": 43.1,
+          "ratio": 1.55
+        }
+      ]
+    },
+    {
+      "key": "building_watch",
+      "signal": "Poor-condition apartment buildings with many eviction orders",
+      "warns_of": "Neglect and evictions in the same buildings (Pod 4's strategic-neglect question)",
+      "threshold": "RentSafeTO score < 70, >= 5 eviction orders per 100 units and >= 5 orders (Jan-Jul)",
+      "source": "measures building_score + ltb_order_count, joined on City address points",
+      "action": "RentSafeTO inspection priority (counts by ward here; building list stays with the inspection team)",
+      "triggered": {
+        "buildings": 3,
+        "units": 766,
+        "orders": 79,
+        "by_ward": [
+          {
+            "place": "ward_19",
+            "name": "Beaches-East York",
+            "buildings": 1
+          },
+          {
+            "place": "ward_16",
+            "name": "Don Valley East",
+            "buildings": 1
+          },
+          {
+            "place": "ward_21",
+            "name": "Scarborough Centre",
+            "buildings": 1
+          }
+        ]
+      }
+    },
+    {
+      "key": "agi_pressure",
+      "signal": "Above-guideline rent increases concentrated in few wards",
+      "warns_of": "Rent pressure on whole buildings (landlord behaviour)",
+      "threshold": "Wards holding the most units under L5 orders (descriptive: no history to set a cut-off yet)",
+      "source": "measure ltb_units_affected (L5)",
+      "action": "Pair with the non-payment rate to watch for arrears in these wards",
+      "triggered": {
+        "total_units": 9757,
+        "top": [
+          {
+            "place": "ward_16",
+            "name": "Don Valley East",
+            "units": 1212,
+            "orders": 10,
+            "median_agi": 3.9
+          },
+          {
+            "place": "ward_12",
+            "name": "Toronto-St. Paul's",
+            "units": 1200,
+            "orders": 15,
+            "median_agi": 2.52
+          },
+          {
+            "place": "ward_08",
+            "name": "Eglinton-Lawrence",
+            "units": 755,
+            "orders": 14,
+            "median_agi": 2.55
+          },
+          {
+            "place": "ward_06",
+            "name": "York Centre",
+            "units": 721,
+            "orders": 10,
+            "median_agi": 3.1
+          },
+          {
+            "place": "ward_17",
+            "name": "Don Valley North",
+            "units": 621,
+            "orders": 6,
+            "median_agi": 3.1
+          }
+        ],
+        "top5_share": 0.462
+      }
+    },
+    {
+      "key": "landlord_grounds",
+      "signal": "Own-use and renovation evictions speeding up",
+      "warns_of": "Landlords moving to no-fault evictions (N12 own use, N13 renovation): a market-pressure behaviour, not tenant arrears",
+      "threshold": "Pace >= 1.5x the baseline and >= 20 weighted orders; z >= 1.96 city-wide, >= 3.1 for a ward",
+      "source": "order PDFs (ltb_order_details grounds, weighted)",
+      "action": "Check renovation-licence applications (City renovictions bylaw) and own-use filings in the flagged area",
+      "triggered": {
+        "city": {
+          "ratio": 0.69,
+          "z": -4.09,
+          "pdfs": 527,
+          "weighted_window": 183,
+          "fires": false
+        },
+        "wards": [],
+        "sparse": false,
+        "note": "From the full PDF run."
+      }
+    }
+  ],
+  "not_a_forecast": "Signals point where to look. They do not predict spikes: the back-test found no skill yet."
+}

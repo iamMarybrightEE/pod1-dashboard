@@ -1,0 +1,51 @@
+{
+  "checked": "2026-12-04",
+  "by": "Claude, reading the masked text of each order",
+  "sample": "60 random parsed orders (python -m etl.run nlp-review, seed 7)",
+  "before": {
+    "orders": 60,
+    "fields_checked": 660,
+    "fields_correct": 635,
+    "pct_correct": 96.2,
+    "by_field_pct": {
+      "outcome": 98.3,
+      "voidable": 98.3,
+      "consent": 95.0,
+      "hearing": 98.3,
+      "tenantpresent": 78.3,
+      "arrears": 96.7,
+      "rent": 96.7,
+      "units": 100.0,
+      "agi": 100.0,
+      "grounds": 96.7,
+      "maintenance": 100.0
+    },
+    "parser": "rules-v5-ner",
+    "orders_all_fields_right": 37
+  },
+  "after": {
+    "orders": 60,
+    "fields_checked": 660,
+    "fields_correct": 659,
+    "pct_correct": 99.8,
+    "by_field_pct": {
+      "outcome": 100.0,
+      "voidable": 100.0,
+      "consent": 100.0,
+      "hearing": 100.0,
+      "tenantpresent": 98.3,
+      "arrears": 100.0,
+      "rent": 100.0,
+      "units": 100.0,
+      "agi": 100.0,
+      "grounds": 100.0,
+      "maintenance": 100.0
+    },
+    "parser": "rules-v6-ner",
+    "orders_all_fields_right": 59,
+    "fields_still_wrong": {
+      "tenantpresent": 1
+    }
+  },
+  "caveat": "The fixes were written from these 60 orders, so 'after' is optimistic. The check was done by Claude reading the masked text of each order, not by a person; a team member's check of a fresh sample is the independent measure."
+}

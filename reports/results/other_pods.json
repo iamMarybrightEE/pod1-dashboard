@@ -1,0 +1,378 @@
+{
+  "status": "ok",
+  "commits": {
+    "pod2": "46324be",
+    "pod3": "0bd5237",
+    "pod4": "d42f66f"
+  },
+  "how": "each pod's own code, unchanged, run by Pod 1",
+  "crosscheck": [
+    {
+      "dataset": "Rental demolition and replacement (records)",
+      "pod1": 172,
+      "others": {
+        "pod3": 173,
+        "pod4": 173
+      },
+      "why": "Same City file, downloaded on different days: a record added or withdrawn in between explains a gap of one."
+    },
+    {
+      "dataset": "RentSafeTO apartment buildings evaluated",
+      "pod1": 3611,
+      "others": {
+        "pod3": 3611
+      },
+      "why": "Pod 1 keeps every evaluation and Pod 3 the latest per building; both cover the same buildings."
+    },
+    {
+      "dataset": "311 property-standards requests, Jan–Oct 2026",
+      "pod1": 17648,
+      "others": {
+        "pod4": 17652
+      },
+      "why": "A gap of 4 requests (0.02%), too small to change any result; not traced further. Pod 1 also reads heat, cooling and multi-tenant-house requests (20,187 tenant-relevant requests in all)."
+    },
+    {
+      "dataset": "L5 (above-guideline) orders in Toronto, Jan–Jul 2026",
+      "pod1": 181,
+      "others": {
+        "pod4": 181
+      },
+      "why": "Same LTB file, same count. Placing them in a ward differs: Pod 4 places 154 by street-address match, Pod 1 166 by matching the City's address points.",
+      "placed_in_ward": {
+        "pod1": 166,
+        "pod4": 154
+      }
+    }
+  ],
+  "ward_tests": {
+    "renovation_permits_vs_renovation_evictions": {
+      "pod": "Pod 4 (Major Alteration permits, Jan–Jul 2026)",
+      "rho": -0.074,
+      "p": 0.7241,
+      "reading": "no link (25 wards, exploratory)",
+      "top_permit_wards": [
+        "University-Rosedale",
+        "Etobicoke North",
+        "Scarborough North"
+      ]
+    },
+    "short_term_rentals_vs_ownuse_evictions": {
+      "pod": "Pod 4 (STR registrations, Dec 2026 snapshot)",
+      "rho": 0.056,
+      "p": 0.7898,
+      "reading": "no link (25 wards, exploratory)",
+      "top_str_wards": [
+        "Spadina-Fort York",
+        "University-Rosedale",
+        "Davenport"
+      ]
+    },
+    "development_applications_vs_eviction_rate": {
+      "pod": "Pod 3 (development applications since 2024)",
+      "rho": -0.164,
+      "p": 0.4345,
+      "reading": "no link (25 wards, exploratory)",
+      "top_devapp_wards": [
+        "Scarborough North",
+        "Willowdale",
+        "Don Valley West"
+      ]
+    },
+    "ward_table": [
+      {
+        "ward": "ward_01",
+        "name": "Etobicoke North",
+        "renters": 16079,
+        "permits_per_1000": 1.93,
+        "renovation_per_1000": 0.0,
+        "str_per_1000": 5.35,
+        "ownuse_per_1000": 1.804,
+        "devapps_per_1000": 1.74,
+        "eviction_rate": 42.3
+      },
+      {
+        "ward": "ward_02",
+        "name": "Etobicoke Centre",
+        "renters": 16358,
+        "permits_per_1000": 1.47,
+        "renovation_per_1000": 0.061,
+        "str_per_1000": 8.99,
+        "ownuse_per_1000": 0.489,
+        "devapps_per_1000": 1.65,
+        "eviction_rate": 27.5
+      },
+      {
+        "ward": "ward_03",
+        "name": "Etobicoke-Lakeshore",
+        "renters": 27953,
+        "permits_per_1000": 1.4,
+        "renovation_per_1000": 0.0,
+        "str_per_1000": 13.02,
+        "ownuse_per_1000": 0.787,
+        "devapps_per_1000": 2.61,
+        "eviction_rate": 19.7
+      },
+      {
+        "ward": "ward_04",
+        "name": "Parkdale-High Park",
+        "renters": 27395,
+        "permits_per_1000": 0.91,
+        "renovation_per_1000": 0.438,
+        "str_per_1000": 14.86,
+        "ownuse_per_1000": 0.913,
+        "devapps_per_1000": 1.46,
+        "eviction_rate": 20.7
+      },
+      {
+        "ward": "ward_05",
+        "name": "York South-Weston",
+        "renters": 23778,
+        "permits_per_1000": 1.09,
+        "renovation_per_1000": 0.084,
+        "str_per_1000": 6.73,
+        "ownuse_per_1000": 0.631,
+        "devapps_per_1000": 1.64,
+        "eviction_rate": 38.3
+      },
+      {
+        "ward": "ward_06",
+        "name": "York Centre",
+        "renters": 22367,
+        "permits_per_1000": 0.67,
+        "renovation_per_1000": 0.0,
+        "str_per_1000": 5.99,
+        "ownuse_per_1000": 0.536,
+        "devapps_per_1000": 1.48,
+        "eviction_rate": 27.5
+      },
+      {
+        "ward": "ward_07",
+        "name": "Humber River-Black Creek",
+        "renters": 17979,
+        "permits_per_1000": 0.95,
+        "renovation_per_1000": 0.167,
+        "str_per_1000": 4.06,
+        "ownuse_per_1000": 0.779,
+        "devapps_per_1000": 1.67,
+        "eviction_rate": 61.6
+      },
+      {
+        "ward": "ward_08",
+        "name": "Eglinton-Lawrence",
+        "renters": 21048,
+        "permits_per_1000": 1.24,
+        "renovation_per_1000": 0.095,
+        "str_per_1000": 7.03,
+        "ownuse_per_1000": 0.76,
+        "devapps_per_1000": 2.66,
+        "eviction_rate": 18.3
+      },
+      {
+        "ward": "ward_09",
+        "name": "Davenport",
+        "renters": 22224,
+        "permits_per_1000": 1.62,
+        "renovation_per_1000": 0.405,
+        "str_per_1000": 25.69,
+        "ownuse_per_1000": 1.35,
+        "devapps_per_1000": 1.98,
+        "eviction_rate": 19.9
+      },
+      {
+        "ward": "ward_10",
+        "name": "Spadina-Fort York",
+        "renters": 46804,
+        "permits_per_1000": 1.84,
+        "renovation_per_1000": 0.021,
+        "str_per_1000": 55.87,
+        "ownuse_per_1000": 0.513,
+        "devapps_per_1000": 1.26,
+        "eviction_rate": 9.6
+      },
+      {
+        "ward": "ward_11",
+        "name": "University-Rosedale",
+        "renters": 30868,
+        "permits_per_1000": 2.4,
+        "renovation_per_1000": 0.454,
+        "str_per_1000": 26.01,
+        "ownuse_per_1000": 0.81,
+        "devapps_per_1000": 1.75,
+        "eviction_rate": 13.5
+      },
+      {
+        "ward": "ward_12",
+        "name": "Toronto-St. Paul's",
+        "renters": 34814,
+        "permits_per_1000": 1.26,
+        "renovation_per_1000": 0.057,
+        "str_per_1000": 6.61,
+        "ownuse_per_1000": 0.661,
+        "devapps_per_1000": 1.92,
+        "eviction_rate": 17.4
+      },
+      {
+        "ward": "ward_13",
+        "name": "Toronto Centre",
+        "renters": 49764,
+        "permits_per_1000": 0.88,
+        "renovation_per_1000": 0.0,
+        "str_per_1000": 18.79,
+        "ownuse_per_1000": 0.543,
+        "devapps_per_1000": 1.45,
+        "eviction_rate": 17.1
+      },
+      {
+        "ward": "ward_14",
+        "name": "Toronto-Danforth",
+        "renters": 20244,
+        "permits_per_1000": 1.14,
+        "renovation_per_1000": 0.099,
+        "str_per_1000": 19.51,
+        "ownuse_per_1000": 0.84,
+        "devapps_per_1000": 1.73,
+        "eviction_rate": 14.9
+      },
+      {
+        "ward": "ward_15",
+        "name": "Don Valley West",
+        "renters": 19813,
+        "permits_per_1000": 0.86,
+        "renovation_per_1000": 0.202,
+        "str_per_1000": 5.75,
+        "ownuse_per_1000": 0.404,
+        "devapps_per_1000": 2.93,
+        "eviction_rate": 17.3
+      },
+      {
+        "ward": "ward_16",
+        "name": "Don Valley East",
+        "renters": 20134,
+        "permits_per_1000": 1.29,
+        "renovation_per_1000": 0.0,
+        "str_per_1000": 3.58,
+        "ownuse_per_1000": 0.745,
+        "devapps_per_1000": 1.74,
+        "eviction_rate": 31.2
+      },
+      {
+        "ward": "ward_17",
+        "name": "Don Valley North",
+        "renters": 19795,
+        "permits_per_1000": 0.96,
+        "renovation_per_1000": 0.101,
+        "str_per_1000": 6.52,
+        "ownuse_per_1000": 0.707,
+        "devapps_per_1000": 1.77,
+        "eviction_rate": 17.3
+      },
+      {
+        "ward": "ward_18",
+        "name": "Willowdale",
+        "renters": 21093,
+        "permits_per_1000": 0.66,
+        "renovation_per_1000": 0.0,
+        "str_per_1000": 13.23,
+        "ownuse_per_1000": 0.996,
+        "devapps_per_1000": 3.13,
+        "eviction_rate": 14.8
+      },
+      {
+        "ward": "ward_19",
+        "name": "Beaches-East York",
+        "renters": 20775,
+        "permits_per_1000": 1.3,
+        "renovation_per_1000": 0.144,
+        "str_per_1000": 15.5,
+        "ownuse_per_1000": 0.674,
+        "devapps_per_1000": 1.35,
+        "eviction_rate": 24.1
+      },
+      {
+        "ward": "ward_20",
+        "name": "Scarborough Southwest",
+        "renters": 18040,
+        "permits_per_1000": 1.39,
+        "renovation_per_1000": 0.0,
+        "str_per_1000": 10.2,
+        "ownuse_per_1000": 0.721,
+        "devapps_per_1000": 1.5,
+        "eviction_rate": 27.9
+      },
+      {
+        "ward": "ward_21",
+        "name": "Scarborough Centre",
+        "renters": 18250,
+        "permits_per_1000": 1.48,
+        "renovation_per_1000": 0.164,
+        "str_per_1000": 5.7,
+        "ownuse_per_1000": 0.877,
+        "devapps_per_1000": 1.7,
+        "eviction_rate": 29.8
+      },
+      {
+        "ward": "ward_22",
+        "name": "Scarborough-Agincourt",
+        "renters": 12194,
+        "permits_per_1000": 0.82,
+        "renovation_per_1000": 0.082,
+        "str_per_1000": 7.46,
+        "ownuse_per_1000": 0.902,
+        "devapps_per_1000": 2.79,
+        "eviction_rate": 24.9
+      },
+      {
+        "ward": "ward_23",
+        "name": "Scarborough North",
+        "renters": 6722,
+        "permits_per_1000": 1.93,
+        "renovation_per_1000": 0.0,
+        "str_per_1000": 9.82,
+        "ownuse_per_1000": 2.083,
+        "devapps_per_1000": 3.27,
+        "eviction_rate": 20.7
+      },
+      {
+        "ward": "ward_24",
+        "name": "Scarborough-Guildwood",
+        "renters": 15553,
+        "permits_per_1000": 1.03,
+        "renovation_per_1000": 0.064,
+        "str_per_1000": 4.57,
+        "ownuse_per_1000": 0.964,
+        "devapps_per_1000": 2.12,
+        "eviction_rate": 29.5
+      },
+      {
+        "ward": "ward_25",
+        "name": "Scarborough-Rouge Park",
+        "renters": 7938,
+        "permits_per_1000": 0.5,
+        "renovation_per_1000": 0.378,
+        "str_per_1000": 10.58,
+        "ownuse_per_1000": 3.276,
+        "devapps_per_1000": 2.77,
+        "eviction_rate": 24.1
+      }
+    ]
+  },
+  "context": {
+    "family_shelters_jan_jul": {
+      "2025": {
+        "mean_rooms_occupied_per_night": 768,
+        "occupancy_rate": 0.993
+      },
+      "2026": {
+        "mean_rooms_occupied_per_night": 661,
+        "occupancy_rate": 0.965
+      }
+    },
+    "social_housing_waitlist": {
+      "quarter": "Q2 2026",
+      "households_waiting": 105536,
+      "housed_that_quarter": 739
+    },
+    "reading": "Context only: a shelter's address is not where a family was evicted from, so these figures describe where evicted households can go, not a link."
+  }
+}

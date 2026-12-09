@@ -1,0 +1,110 @@
+{
+  "pdfs": 17130,
+  "parsed": 16865,
+  "no_text_layer": 265,
+  "read_by_ocr": 266,
+  "scanned": 531,
+  "parser": [
+    [
+      "rules-v6-ner",
+      16865
+    ]
+  ],
+  "mode": [
+    [
+      "all",
+      17130
+    ]
+  ],
+  "coverage": {
+    "hearing_read": 0.965,
+    "tenantpresent_read_when_hearing": 0.941,
+    "arrears_read_l1_decided": 0.91,
+    "rent_read_l1": 0.529,
+    "units_read_multiunit_granted": 0.816,
+    "outcome_other_share": 0.024,
+    "french_orders": 81
+  },
+  "spot_checks": [
+    {
+      "parser": "rules-v2",
+      "orders": 15,
+      "outcome_correct": 10,
+      "tenantpresent_correct": 13,
+      "arrears_found_correct": "6 of 6",
+      "errors": {
+        "review order 1": "tenancy continues on conditions, labelled money",
+        "review order 2": "tenancy continues on conditions, labelled money",
+        "review order 3": "standard eviction labelled review (review wording elsewhere in text)",
+        "review order 4": "eviction denied on payment conditions, labelled money",
+        "review order 5": "review that replaced the order with an eviction, labelled review",
+        "review order 6": "tenant attended, attendance not read"
+      }
+    },
+    {
+      "parser": "rules-v3",
+      "orders": 15,
+      "outcome_correct": 14,
+      "tenantpresent_correct": 13,
+      "arrears_found_correct": "7 of 7 (2 stated amounts missed)",
+      "errors": {
+        "review order 7": "denied set-aside motion labelled setaside (fixed in v4: review)",
+        "review order 8": "tenant absence at an earlier hearing read as presence",
+        "review order 9": "arrears stated as '$X for arrears' missed (fixed in v4)"
+      },
+      "dropped_field": "owed (total payable): 3 of 6 values wrong, removed in v4"
+    }
+  ],
+  "human_review": {
+    "checked": "2026-12-04",
+    "by": "Claude, reading the masked text of each order",
+    "sample": "60 random parsed orders (python -m etl.run nlp-review, seed 7)",
+    "before": {
+      "orders": 60,
+      "fields_checked": 660,
+      "fields_correct": 635,
+      "pct_correct": 96.2,
+      "by_field_pct": {
+        "outcome": 98.3,
+        "voidable": 98.3,
+        "consent": 95.0,
+        "hearing": 98.3,
+        "tenantpresent": 78.3,
+        "arrears": 96.7,
+        "rent": 96.7,
+        "units": 100.0,
+        "agi": 100.0,
+        "grounds": 96.7,
+        "maintenance": 100.0
+      },
+      "parser": "rules-v5-ner",
+      "orders_all_fields_right": 37
+    },
+    "after": {
+      "orders": 60,
+      "fields_checked": 660,
+      "fields_correct": 659,
+      "pct_correct": 99.8,
+      "by_field_pct": {
+        "outcome": 100.0,
+        "voidable": 100.0,
+        "consent": 100.0,
+        "hearing": 100.0,
+        "tenantpresent": 98.3,
+        "arrears": 100.0,
+        "rent": 100.0,
+        "units": 100.0,
+        "agi": 100.0,
+        "grounds": 100.0,
+        "maintenance": 100.0
+      },
+      "parser": "rules-v6-ner",
+      "orders_all_fields_right": 59,
+      "fields_still_wrong": {
+        "tenantpresent": 1
+      }
+    },
+    "caveat": "The fixes were written from these 60 orders, so 'after' is optimistic. The check was done by Claude reading the masked text of each order, not by a person; a team member's check of a fresh sample is the independent measure."
+  },
+  "privacy": "names and units masked (etl/redact.py) before the rules read the text; text is parsed in memory only; payload holds numbers and fixed category words; unit numbers are counted, never stored"
+}

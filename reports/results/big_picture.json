@@ -1,0 +1,820 @@
+{
+  "buildings_pod3_pod4": {
+    "buildings_matched": 3591,
+    "units": 329157,
+    "eviction_orders_in_these_buildings": 8720,
+    "share_of_all_eviction_orders": 0.683,
+    "buildings_with_any_eviction_order": 1889,
+    "by_score_band": [
+      {
+        "band": "<60",
+        "buildings": 5,
+        "units": 399,
+        "evictions": 21,
+        "per_100_units": 5.26
+      },
+      {
+        "band": "60-69",
+        "buildings": 15,
+        "units": 1043,
+        "evictions": 68,
+        "per_100_units": 6.52
+      },
+      {
+        "band": "70-79",
+        "buildings": 229,
+        "units": 16559,
+        "evictions": 589,
+        "per_100_units": 3.56
+      },
+      {
+        "band": "80-89",
+        "buildings": 898,
+        "units": 74955,
+        "evictions": 2025,
+        "per_100_units": 2.7
+      },
+      {
+        "band": "90+",
+        "buildings": 2444,
+        "units": 236201,
+        "evictions": 6017,
+        "per_100_units": 2.55
+      }
+    ],
+    "by_property_type": [
+      {
+        "type": "private",
+        "buildings": 3029,
+        "units": 261715,
+        "evictions": 7910,
+        "per_100_units": 3.02
+      },
+      {
+        "type": "social housing",
+        "buildings": 237,
+        "units": 19900,
+        "evictions": 318,
+        "per_100_units": 1.6
+      },
+      {
+        "type": "tchc",
+        "buildings": 325,
+        "units": 47542,
+        "evictions": 492,
+        "per_100_units": 1.03
+      }
+    ],
+    "model": {
+      "what": "eviction orders per unit, negative binomial, exposure = units",
+      "score_10": "rate ratio per 10 points HIGHER score (better condition)",
+      "coefficients": {
+        "score_10": {
+          "irr": 0.84,
+          "range_95": [
+            0.781,
+            0.904
+          ],
+          "p": 0.0
+        },
+        "age_10": {
+          "irr": 1.022,
+          "range_95": [
+            0.992,
+            1.052
+          ],
+          "p": 0.1529
+        },
+        "log_units": {
+          "irr": 1.113,
+          "range_95": [
+            1.052,
+            1.178
+          ],
+          "p": 0.0002
+        },
+        "type_socialhousing": {
+          "irr": 0.599,
+          "range_95": [
+            0.485,
+            0.739
+          ],
+          "p": 0.0
+        },
+        "type_tchc": {
+          "irr": 0.332,
+          "range_95": [
+            0.278,
+            0.395
+          ],
+          "p": 0.0
+        }
+      }
+    },
+    "join": "same City address point (identical coordinates) for the LTB order and the building",
+    "caveat": "Association, not cause: older, larger private towers both score lower and house more tenants at risk. Orders at addresses with no RentSafeTO building (houses, small buildings, condos) are outside this comparison."
+  },
+  "complaints_pod4": {
+    "wards": 25,
+    "spearman_ward_rates": {
+      "rho": 0.474,
+      "p": 0.0167
+    },
+    "partial_given_vulnerability": {
+      "r": 0.177,
+      "p": 0.3983
+    },
+    "weekly_within_ward_lead_lag": {
+      "-4": {
+        "r": -0.032,
+        "p_perm": 0.4052
+      },
+      "-3": {
+        "r": -0.002,
+        "p_perm": 0.9681
+      },
+      "-2": {
+        "r": -0.046,
+        "p_perm": 0.2295
+      },
+      "-1": {
+        "r": -0.08,
+        "p_perm": 0.0379
+      },
+      "0": {
+        "r": -0.009,
+        "p_perm": 0.8084
+      },
+      "1": {
+        "r": 0.006,
+        "p_perm": 0.8623
+      },
+      "2": {
+        "r": -0.019,
+        "p_perm": 0.6008
+      },
+      "3": {
+        "r": -0.04,
+        "p_perm": 0.2934
+      },
+      "4": {
+        "r": -0.079,
+        "p_perm": 0.0479
+      }
+    },
+    "reading": "lag > 0 means complaints this week against eviction orders that many weeks later",
+    "ward_table": [
+      {
+        "ward": "ward_01",
+        "eviction_rate": 42.3,
+        "sr_per_1000": 30.16,
+        "vuln": 1.19
+      },
+      {
+        "ward": "ward_02",
+        "eviction_rate": 27.5,
+        "sr_per_1000": 23.54,
+        "vuln": 0.1
+      },
+      {
+        "ward": "ward_03",
+        "eviction_rate": 19.7,
+        "sr_per_1000": 19.86,
+        "vuln": -0.42
+      },
+      {
+        "ward": "ward_04",
+        "eviction_rate": 20.7,
+        "sr_per_1000": 24.71,
+        "vuln": -0.35
+      },
+      {
+        "ward": "ward_05",
+        "eviction_rate": 38.3,
+        "sr_per_1000": 27.46,
+        "vuln": 1.16
+      },
+      {
+        "ward": "ward_06",
+        "eviction_rate": 27.5,
+        "sr_per_1000": 19.18,
+        "vuln": 0.37
+      },
+      {
+        "ward": "ward_07",
+        "eviction_rate": 61.6,
+        "sr_per_1000": 25.36,
+        "vuln": 1.52
+      },
+      {
+        "ward": "ward_08",
+        "eviction_rate": 18.3,
+        "sr_per_1000": 22.9,
+        "vuln": -0.38
+      },
+      {
+        "ward": "ward_09",
+        "eviction_rate": 19.9,
+        "sr_per_1000": 36.58,
+        "vuln": -0.35
+      },
+      {
+        "ward": "ward_10",
+        "eviction_rate": 9.6,
+        "sr_per_1000": 8.82,
+        "vuln": -1.1
+      },
+      {
+        "ward": "ward_11",
+        "eviction_rate": 13.5,
+        "sr_per_1000": 24.49,
+        "vuln": -0.88
+      },
+      {
+        "ward": "ward_12",
+        "eviction_rate": 17.4,
+        "sr_per_1000": 16.66,
+        "vuln": -0.71
+      },
+      {
+        "ward": "ward_13",
+        "eviction_rate": 17.1,
+        "sr_per_1000": 16.62,
+        "vuln": -0.28
+      },
+      {
+        "ward": "ward_14",
+        "eviction_rate": 14.9,
+        "sr_per_1000": 32.8,
+        "vuln": -0.46
+      },
+      {
+        "ward": "ward_15",
+        "eviction_rate": 17.3,
+        "sr_per_1000": 24.73,
+        "vuln": -0.32
+      },
+      {
+        "ward": "ward_16",
+        "eviction_rate": 31.2,
+        "sr_per_1000": 19.07,
+        "vuln": 0.62
+      },
+      {
+        "ward": "ward_17",
+        "eviction_rate": 17.3,
+        "sr_per_1000": 14.2,
+        "vuln": -0.14
+      },
+      {
+        "ward": "ward_18",
+        "eviction_rate": 14.8,
+        "sr_per_1000": 15.6,
+        "vuln": -0.46
+      },
+      {
+        "ward": "ward_19",
+        "eviction_rate": 24.1,
+        "sr_per_1000": 31.29,
+        "vuln": -0.11
+      },
+      {
+        "ward": "ward_20",
+        "eviction_rate": 27.9,
+        "sr_per_1000": 37.36,
+        "vuln": 0.56
+      },
+      {
+        "ward": "ward_21",
+        "eviction_rate": 29.8,
+        "sr_per_1000": 29.26,
+        "vuln": 0.62
+      },
+      {
+        "ward": "ward_22",
+        "eviction_rate": 24.9,
+        "sr_per_1000": 25.18,
+        "vuln": 0.41
+      },
+      {
+        "ward": "ward_23",
+        "eviction_rate": 20.7,
+        "sr_per_1000": 25.14,
+        "vuln": 0.37
+      },
+      {
+        "ward": "ward_24",
+        "eviction_rate": 29.5,
+        "sr_per_1000": 31.31,
+        "vuln": 0.78
+      },
+      {
+        "ward": "ward_25",
+        "eviction_rate": 24.1,
+        "sr_per_1000": 35.65,
+        "vuln": 0.35
+      }
+    ]
+  },
+  "shelters_pod2": {
+    "weeks": 29,
+    "eviction_vs_families_weekly_change": {
+      "r": 0.05,
+      "p": 0.8007
+    },
+    "eviction_leads_families_2w": {
+      "r": 0.134,
+      "p": 0.5149
+    },
+    "eviction_leads_families_4w": {
+      "r": 0.295,
+      "p": 0.1617
+    },
+    "eviction_vs_refugee_weekly_change": {
+      "r": 0.047,
+      "p": 0.8114
+    },
+    "eviction_leads_refugee_2w": {
+      "r": 0.278,
+      "p": 0.1698
+    },
+    "eviction_leads_refugee_4w": {
+      "r": 0.205,
+      "p": 0.3363
+    },
+    "eviction_vs_all_weekly_change": {
+      "r": -0.139,
+      "p": 0.4801
+    },
+    "eviction_leads_all_2w": {
+      "r": -0.106,
+      "p": 0.6057
+    },
+    "eviction_leads_all_4w": {
+      "r": 0.16,
+      "p": 0.4566
+    },
+    "series": [
+      {
+        "week": "2026-W02",
+        "ev": 593,
+        "np": 351,
+        "families": 707.7,
+        "refugee": 1141.9,
+        "all": 7028.0
+      },
+      {
+        "week": "2026-W03",
+        "ev": 510,
+        "np": 369,
+        "families": 707.6,
+        "refugee": 1146.1,
+        "all": 7148.0
+      },
+      {
+        "week": "2026-W04",
+        "ev": 486,
+        "np": 305,
+        "families": 706.9,
+        "refugee": 1152.6,
+        "all": 7266.3
+      },
+      {
+        "week": "2026-W05",
+        "ev": 575,
+        "np": 370,
+        "families": 713.1,
+        "refugee": 1157.3,
+        "all": 7398.7
+      },
+      {
+        "week": "2026-W06",
+        "ev": 508,
+        "np": 355,
+        "families": 700.0,
+        "refugee": 1154.0,
+        "all": 7418.1
+      },
+      {
+        "week": "2026-W07",
+        "ev": 450,
+        "np": 316,
+        "families": 696.3,
+        "refugee": 1135.7,
+        "all": 7242.3
+      },
+      {
+        "week": "2026-W08",
+        "ev": 371,
+        "np": 260,
+        "families": 692.9,
+        "refugee": 1100.6,
+        "all": 7037.0
+      },
+      {
+        "week": "2026-W09",
+        "ev": 402,
+        "np": 281,
+        "families": 690.6,
+        "refugee": 1083.9,
+        "all": 7007.6
+      },
+      {
+        "week": "2026-W10",
+        "ev": 422,
+        "np": 285,
+        "families": 672.1,
+        "refugee": 1039.1,
+        "all": 6815.1
+      },
+      {
+        "week": "2026-W11",
+        "ev": 451,
+        "np": 297,
+        "families": 668.9,
+        "refugee": 1012.3,
+        "all": 6724.7
+      },
+      {
+        "week": "2026-W12",
+        "ev": 404,
+        "np": 266,
+        "families": 664.0,
+        "refugee": 995.7,
+        "all": 6757.7
+      },
+      {
+        "week": "2026-W13",
+        "ev": 383,
+        "np": 271,
+        "families": 668.9,
+        "refugee": 988.4,
+        "all": 6772.7
+      },
+      {
+        "week": "2026-W14",
+        "ev": 407,
+        "np": 282,
+        "families": 669.0,
+        "refugee": 959.1,
+        "all": 6622.9
+      },
+      {
+        "week": "2026-W15",
+        "ev": 374,
+        "np": 295,
+        "families": 664.7,
+        "refugee": 926.1,
+        "all": 6587.6
+      },
+      {
+        "week": "2026-W16",
+        "ev": 425,
+        "np": 295,
+        "families": 666.7,
+        "refugee": 910.6,
+        "all": 6455.1
+      },
+      {
+        "week": "2026-W17",
+        "ev": 418,
+        "np": 307,
+        "families": 672.4,
+        "refugee": 911.6,
+        "all": 6341.6
+      },
+      {
+        "week": "2026-W18",
+        "ev": 393,
+        "np": 277,
+        "families": 671.0,
+        "refugee": 905.9,
+        "all": 6262.9
+      },
+      {
+        "week": "2026-W19",
+        "ev": 424,
+        "np": 318,
+        "families": 653.4,
+        "refugee": 886.6,
+        "all": 6173.4
+      },
+      {
+        "week": "2026-W20",
+        "ev": 399,
+        "np": 282,
+        "families": 655.4,
+        "refugee": 880.4,
+        "all": 6120.4
+      },
+      {
+        "week": "2026-W21",
+        "ev": 335,
+        "np": 224,
+        "families": 659.0,
+        "refugee": 873.3,
+        "all": 6133.4
+      },
+      {
+        "week": "2026-W22",
+        "ev": 435,
+        "np": 312,
+        "families": 658.4,
+        "refugee": 868.4,
+        "all": 6082.0
+      },
+      {
+        "week": "2026-W23",
+        "ev": 421,
+        "np": 297,
+        "families": 646.6,
+        "refugee": 844.4,
+        "all": 6023.1
+      },
+      {
+        "week": "2026-W24",
+        "ev": 454,
+        "np": 333,
+        "families": 643.4,
+        "refugee": 838.9,
+        "all": 6012.3
+      },
+      {
+        "week": "2026-W25",
+        "ev": 368,
+        "np": 230,
+        "families": 651.1,
+        "refugee": 836.3,
+        "all": 6026.6
+      },
+      {
+        "week": "2026-W26",
+        "ev": 428,
+        "np": 309,
+        "families": 665.0,
+        "refugee": 832.6,
+        "all": 6034.1
+      },
+      {
+        "week": "2026-W27",
+        "ev": 351,
+        "np": 252,
+        "families": 666.3,
+        "refugee": 816.3,
+        "all": 6076.1
+      },
+      {
+        "week": "2026-W28",
+        "ev": 408,
+        "np": 290,
+        "families": 660.4,
+        "refugee": 809.3,
+        "all": 6003.0
+      },
+      {
+        "week": "2026-W29",
+        "ev": 370,
+        "np": 222,
+        "families": 662.1,
+        "refugee": 802.7,
+        "all": 6048.1
+      },
+      {
+        "week": "2026-W30",
+        "ev": 426,
+        "np": 293,
+        "families": 665.1,
+        "refugee": 797.7,
+        "all": 5981.1
+      }
+    ],
+    "reading": "City-wide only: shelter data has no link to where the household was evicted from, so no ward-level link can be tested."
+  },
+  "demolitions_pod3_pod4": {
+    "renovation_ground_pdfs": 65,
+    "ownuse_ground_pdfs": 454,
+    "spearman_demolitions_vs_renovation_orders": {
+      "rho": 0.108,
+      "p": 0.6073
+    },
+    "verdict": "no link: wards with more approved rental demolitions do not have more renovation-ground (N13) eviction orders (rho 0.11, p 0.61, 65 orders)",
+    "ward_table": [
+      {
+        "ward": "ward_01",
+        "demolished_since_2017": 0,
+        "renovation_orders_est": 0,
+        "renovation_pdfs": 0,
+        "ownuse_orders_est": 29,
+        "ownuse_pdfs": 29
+      },
+      {
+        "ward": "ward_02",
+        "demolished_since_2017": 266,
+        "renovation_orders_est": 1,
+        "renovation_pdfs": 1,
+        "ownuse_orders_est": 8,
+        "ownuse_pdfs": 8
+      },
+      {
+        "ward": "ward_03",
+        "demolished_since_2017": 20,
+        "renovation_orders_est": 0,
+        "renovation_pdfs": 0,
+        "ownuse_orders_est": 22,
+        "ownuse_pdfs": 22
+      },
+      {
+        "ward": "ward_04",
+        "demolished_since_2017": 338,
+        "renovation_orders_est": 12,
+        "renovation_pdfs": 12,
+        "ownuse_orders_est": 25,
+        "ownuse_pdfs": 25
+      },
+      {
+        "ward": "ward_05",
+        "demolished_since_2017": 61,
+        "renovation_orders_est": 2,
+        "renovation_pdfs": 2,
+        "ownuse_orders_est": 15,
+        "ownuse_pdfs": 15
+      },
+      {
+        "ward": "ward_06",
+        "demolished_since_2017": 258,
+        "renovation_orders_est": 0,
+        "renovation_pdfs": 0,
+        "ownuse_orders_est": 12,
+        "ownuse_pdfs": 12
+      },
+      {
+        "ward": "ward_07",
+        "demolished_since_2017": 236,
+        "renovation_orders_est": 3,
+        "renovation_pdfs": 3,
+        "ownuse_orders_est": 14,
+        "ownuse_pdfs": 14
+      },
+      {
+        "ward": "ward_08",
+        "demolished_since_2017": 404,
+        "renovation_orders_est": 2,
+        "renovation_pdfs": 2,
+        "ownuse_orders_est": 16,
+        "ownuse_pdfs": 16
+      },
+      {
+        "ward": "ward_09",
+        "demolished_since_2017": 103,
+        "renovation_orders_est": 9,
+        "renovation_pdfs": 9,
+        "ownuse_orders_est": 30,
+        "ownuse_pdfs": 30
+      },
+      {
+        "ward": "ward_10",
+        "demolished_since_2017": 173,
+        "renovation_orders_est": 1,
+        "renovation_pdfs": 1,
+        "ownuse_orders_est": 24,
+        "ownuse_pdfs": 24
+      },
+      {
+        "ward": "ward_11",
+        "demolished_since_2017": 548,
+        "renovation_orders_est": 14,
+        "renovation_pdfs": 14,
+        "ownuse_orders_est": 25,
+        "ownuse_pdfs": 25
+      },
+      {
+        "ward": "ward_12",
+        "demolished_since_2017": 1095,
+        "renovation_orders_est": 2,
+        "renovation_pdfs": 2,
+        "ownuse_orders_est": 23,
+        "ownuse_pdfs": 23
+      },
+      {
+        "ward": "ward_13",
+        "demolished_since_2017": 1628,
+        "renovation_orders_est": 0,
+        "renovation_pdfs": 0,
+        "ownuse_orders_est": 27,
+        "ownuse_pdfs": 27
+      },
+      {
+        "ward": "ward_14",
+        "demolished_since_2017": 221,
+        "renovation_orders_est": 2,
+        "renovation_pdfs": 2,
+        "ownuse_orders_est": 17,
+        "ownuse_pdfs": 17
+      },
+      {
+        "ward": "ward_15",
+        "demolished_since_2017": 518,
+        "renovation_orders_est": 4,
+        "renovation_pdfs": 4,
+        "ownuse_orders_est": 8,
+        "ownuse_pdfs": 8
+      },
+      {
+        "ward": "ward_16",
+        "demolished_since_2017": 391,
+        "renovation_orders_est": 0,
+        "renovation_pdfs": 0,
+        "ownuse_orders_est": 15,
+        "ownuse_pdfs": 15
+      },
+      {
+        "ward": "ward_17",
+        "demolished_since_2017": 98,
+        "renovation_orders_est": 2,
+        "renovation_pdfs": 2,
+        "ownuse_orders_est": 14,
+        "ownuse_pdfs": 14
+      },
+      {
+        "ward": "ward_18",
+        "demolished_since_2017": 450,
+        "renovation_orders_est": 0,
+        "renovation_pdfs": 0,
+        "ownuse_orders_est": 21,
+        "ownuse_pdfs": 21
+      },
+      {
+        "ward": "ward_19",
+        "demolished_since_2017": 97,
+        "renovation_orders_est": 3,
+        "renovation_pdfs": 3,
+        "ownuse_orders_est": 14,
+        "ownuse_pdfs": 14
+      },
+      {
+        "ward": "ward_20",
+        "demolished_since_2017": 136,
+        "renovation_orders_est": 0,
+        "renovation_pdfs": 0,
+        "ownuse_orders_est": 13,
+        "ownuse_pdfs": 13
+      },
+      {
+        "ward": "ward_21",
+        "demolished_since_2017": 0,
+        "renovation_orders_est": 3,
+        "renovation_pdfs": 3,
+        "ownuse_orders_est": 16,
+        "ownuse_pdfs": 16
+      },
+      {
+        "ward": "ward_22",
+        "demolished_since_2017": 56,
+        "renovation_orders_est": 1,
+        "renovation_pdfs": 1,
+        "ownuse_orders_est": 11,
+        "ownuse_pdfs": 11
+      },
+      {
+        "ward": "ward_23",
+        "demolished_since_2017": 0,
+        "renovation_orders_est": 0,
+        "renovation_pdfs": 0,
+        "ownuse_orders_est": 14,
+        "ownuse_pdfs": 14
+      },
+      {
+        "ward": "ward_24",
+        "demolished_since_2017": 0,
+        "renovation_orders_est": 1,
+        "renovation_pdfs": 1,
+        "ownuse_orders_est": 15,
+        "ownuse_pdfs": 15
+      },
+      {
+        "ward": "ward_25",
+        "demolished_since_2017": 0,
+        "renovation_orders_est": 3,
+        "renovation_pdfs": 3,
+        "ownuse_orders_est": 26,
+        "ownuse_pdfs": 26
+      }
+    ]
+  },
+  "cross_pod_check_pod4": {
+    "note": "Same LTB file as Pod 4 (Jan-Jul 2026).",
+    "l5_toronto": {
+      "pod4": 181,
+      "pod1": 181
+    },
+    "l5_placed_in_ward": {
+      "pod4": 151,
+      "pod1": 166
+    },
+    "eviction_orders_placed": {
+      "pod4": 8437,
+      "pod1_definition": "Order documents only, L1/L2/L4",
+      "pod1": 9948
+    }
+  }
+}

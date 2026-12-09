@@ -1,0 +1,1237 @@
+{
+  "method": "DBSCAN, haversine, eps 250 m, min_samples 25 eviction orders; area hotspot = cluster over >= 3 distinct addresses",
+  "main": {
+    "eps_m": 250,
+    "min_samples": 25,
+    "orders": 12598,
+    "area_hotspots": 106,
+    "orders_in_area_hotspots": 7195,
+    "share_in_area_hotspots": 0.571,
+    "single_building_concentrations": 2,
+    "orders_in_single_buildings": 95,
+    "share_in_single_buildings": 0.008,
+    "hotspots_spanning_ward_boundaries": 19,
+    "area_hotspot_orders_by_ward": {
+      "ward_07": 895,
+      "ward_13": 829,
+      "ward_05": 584,
+      "ward_12": 536,
+      "ward_04": 490,
+      "ward_01": 468,
+      "ward_06": 396,
+      "ward_16": 384,
+      "ward_21": 278,
+      "ward_19": 273,
+      "ward_03": 264,
+      "ward_02": 255,
+      "ward_10": 250,
+      "ward_24": 244,
+      "ward_20": 170,
+      "ward_11": 141,
+      "ward_09": 133,
+      "ward_22": 133,
+      "ward_15": 122,
+      "ward_14": 112,
+      "ward_08": 80,
+      "ward_17": 77,
+      "ward_25": 44,
+      "ward_18": 37
+    },
+    "areas": [
+      {
+        "orders": 794,
+        "addresses": 215,
+        "ward": "ward_13",
+        "ward_name": "Toronto Centre",
+        "neighbourhoods": [
+          "North St.James Town",
+          "Church-Wellesley",
+          "Moss Park"
+        ],
+        "spans_wards": true
+      },
+      {
+        "orders": 435,
+        "addresses": 134,
+        "ward": "ward_04",
+        "ward_name": "Parkdale-High Park",
+        "neighbourhoods": [
+          "South Parkdale",
+          "Roncesvalles",
+          "Little Portugal"
+        ],
+        "spans_wards": true
+      },
+      {
+        "orders": 234,
+        "addresses": 72,
+        "ward": "ward_12",
+        "ward_name": "Toronto-St. Paul's",
+        "neighbourhoods": [
+          "North Toronto",
+          "Yonge-Eglinton",
+          "South Eglinton-Davisville"
+        ],
+        "spans_wards": true
+      },
+      {
+        "orders": 197,
+        "addresses": 3,
+        "ward": "ward_01",
+        "ward_name": "Etobicoke North",
+        "neighbourhoods": [
+          "Mount Olive-Silverstone-Jamestown"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 182,
+        "addresses": 10,
+        "ward": "ward_07",
+        "ward_name": "Humber River-Black Creek",
+        "neighbourhoods": [
+          "Humbermede",
+          "Humber Summit"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 171,
+        "addresses": 21,
+        "ward": "ward_07",
+        "ward_name": "Humber River-Black Creek",
+        "neighbourhoods": [
+          "Glenfield-Jane Heights"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 167,
+        "addresses": 21,
+        "ward": "ward_07",
+        "ward_name": "Humber River-Black Creek",
+        "neighbourhoods": [
+          "Black Creek"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 139,
+        "addresses": 20,
+        "ward": "ward_05",
+        "ward_name": "York South-Weston",
+        "neighbourhoods": [
+          "Weston",
+          "Humber Heights-Westmount"
+        ],
+        "spans_wards": true
+      },
+      {
+        "orders": 134,
+        "addresses": 8,
+        "ward": "ward_07",
+        "ward_name": "Humber River-Black Creek",
+        "neighbourhoods": [
+          "Oakdale-Beverley Heights"
+        ],
+        "spans_wards": true
+      },
+      {
+        "orders": 124,
+        "addresses": 23,
+        "ward": "ward_12",
+        "ward_name": "Toronto-St. Paul's",
+        "neighbourhoods": [
+          "South Eglinton-Davisville",
+          "Mount Pleasant East",
+          "Yonge-Eglinton"
+        ],
+        "spans_wards": true
+      },
+      {
+        "orders": 122,
+        "addresses": 20,
+        "ward": "ward_15",
+        "ward_name": "Don Valley West",
+        "neighbourhoods": [
+          "Thorncliffe Park"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 113,
+        "addresses": 23,
+        "ward": "ward_16",
+        "ward_name": "Don Valley East",
+        "neighbourhoods": [
+          "Flemingdon Park"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 112,
+        "addresses": 40,
+        "ward": "ward_14",
+        "ward_name": "Toronto-Danforth",
+        "neighbourhoods": [
+          "Broadview North",
+          "Danforth East York",
+          "Old East York"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 108,
+        "addresses": 17,
+        "ward": "ward_06",
+        "ward_name": "York Centre",
+        "neighbourhoods": [
+          "Westminster-Branson",
+          "Newtonbrook West"
+        ],
+        "spans_wards": true
+      },
+      {
+        "orders": 107,
+        "addresses": 16,
+        "ward": "ward_05",
+        "ward_name": "York South-Weston",
+        "neighbourhoods": [
+          "Weston"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 106,
+        "addresses": 15,
+        "ward": "ward_07",
+        "ward_name": "Humber River-Black Creek",
+        "neighbourhoods": [
+          "York University Heights"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 101,
+        "addresses": 24,
+        "ward": "ward_01",
+        "ward_name": "Etobicoke North",
+        "neighbourhoods": [
+          "Kingsview Village-The Westway",
+          "Willowridge-Martingrove-Richview"
+        ],
+        "spans_wards": true
+      },
+      {
+        "orders": 89,
+        "addresses": 20,
+        "ward": "ward_09",
+        "ward_name": "Davenport",
+        "neighbourhoods": [
+          "Junction-Wallace Emerson"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 84,
+        "addresses": 21,
+        "ward": "ward_01",
+        "ward_name": "Etobicoke North",
+        "neighbourhoods": [
+          "Rexdale-Kipling",
+          "Elms-Old Rexdale"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 83,
+        "addresses": 16,
+        "ward": "ward_02",
+        "ward_name": "Etobicoke Centre",
+        "neighbourhoods": [
+          "Etobicoke West Mall",
+          "Islington"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 76,
+        "addresses": 26,
+        "ward": "ward_21",
+        "ward_name": "Scarborough Centre",
+        "neighbourhoods": [
+          "Wexford/Maryvale",
+          "Victoria Village"
+        ],
+        "spans_wards": true
+      },
+      {
+        "orders": 75,
+        "addresses": 9,
+        "ward": "ward_19",
+        "ward_name": "Beaches-East York",
+        "neighbourhoods": [
+          "Taylor-Massey"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 74,
+        "addresses": 9,
+        "ward": "ward_22",
+        "ward_name": "Scarborough-Agincourt",
+        "neighbourhoods": [
+          "Tam O'Shanter-Sullivan"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 70,
+        "addresses": 16,
+        "ward": "ward_19",
+        "ward_name": "Beaches-East York",
+        "neighbourhoods": [
+          "O'Connor-Parkview",
+          "Clairlea-Birchmount"
+        ],
+        "spans_wards": true
+      },
+      {
+        "orders": 70,
+        "addresses": 7,
+        "ward": "ward_06",
+        "ward_name": "York Centre",
+        "neighbourhoods": [
+          "Westminster-Branson"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 68,
+        "addresses": 3,
+        "ward": "ward_05",
+        "ward_name": "York South-Weston",
+        "neighbourhoods": [
+          "Weston"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 68,
+        "addresses": 13,
+        "ward": "ward_16",
+        "ward_name": "Don Valley East",
+        "neighbourhoods": [
+          "Fenside-Parkwoods",
+          "Parkwoods-O'Connor Hills"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 67,
+        "addresses": 5,
+        "ward": "ward_02",
+        "ward_name": "Etobicoke Centre",
+        "neighbourhoods": [
+          "Etobicoke West Mall",
+          "Eringate-Centennial-West Deane"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 67,
+        "addresses": 5,
+        "ward": "ward_07",
+        "ward_name": "Humber River-Black Creek",
+        "neighbourhoods": [
+          "Glenfield-Jane Heights"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 65,
+        "addresses": 6,
+        "ward": "ward_21",
+        "ward_name": "Scarborough Centre",
+        "neighbourhoods": [
+          "Eglinton East"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 64,
+        "addresses": 12,
+        "ward": "ward_10",
+        "ward_name": "Spadina-Fort York",
+        "neighbourhoods": [
+          "St Lawrence-East Bayfront-The Islands"
+        ],
+        "spans_wards": true
+      },
+      {
+        "orders": 63,
+        "addresses": 19,
+        "ward": "ward_20",
+        "ward_name": "Scarborough Southwest",
+        "neighbourhoods": [
+          "Ionview"
+        ],
+        "spans_wards": true
+      },
+      {
+        "orders": 61,
+        "addresses": 9,
+        "ward": "ward_16",
+        "ward_name": "Don Valley East",
+        "neighbourhoods": [
+          "Fenside-Parkwoods"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 61,
+        "addresses": 6,
+        "ward": "ward_05",
+        "ward_name": "York South-Weston",
+        "neighbourhoods": [
+          "Mount Dennis"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 59,
+        "addresses": 10,
+        "ward": "ward_22",
+        "ward_name": "Scarborough-Agincourt",
+        "neighbourhoods": [
+          "East L'Amoreaux"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 55,
+        "addresses": 9,
+        "ward": "ward_19",
+        "ward_name": "Beaches-East York",
+        "neighbourhoods": [
+          "Taylor-Massey"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 55,
+        "addresses": 18,
+        "ward": "ward_04",
+        "ward_name": "Parkdale-High Park",
+        "neighbourhoods": [
+          "High Park North"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 54,
+        "addresses": 7,
+        "ward": "ward_16",
+        "ward_name": "Don Valley East",
+        "neighbourhoods": [
+          "Fenside-Parkwoods",
+          "Parkwoods-O'Connor Hills"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 53,
+        "addresses": 9,
+        "ward": "ward_02",
+        "ward_name": "Etobicoke Centre",
+        "neighbourhoods": [
+          "Willowridge-Martingrove-Richview"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 53,
+        "addresses": 27,
+        "ward": "ward_03",
+        "ward_name": "Etobicoke-Lakeshore",
+        "neighbourhoods": [
+          "Stonegate-Queensway"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 53,
+        "addresses": 30,
+        "ward": "ward_12",
+        "ward_name": "Toronto-St. Paul's",
+        "neighbourhoods": [
+          "Humewood-Cedarvale",
+          "Forest Hill South",
+          "Casa Loma"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 51,
+        "addresses": 9,
+        "ward": "ward_06",
+        "ward_name": "York Centre",
+        "neighbourhoods": [
+          "Oakdale-Beverley Heights"
+        ],
+        "spans_wards": true
+      },
+      {
+        "orders": 51,
+        "addresses": 24,
+        "ward": "ward_11",
+        "ward_name": "University-Rosedale",
+        "neighbourhoods": [
+          "Annex"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 48,
+        "addresses": 8,
+        "ward": "ward_21",
+        "ward_name": "Scarborough Centre",
+        "neighbourhoods": [
+          "Eglinton East"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 48,
+        "addresses": 7,
+        "ward": "ward_24",
+        "ward_name": "Scarborough-Guildwood",
+        "neighbourhoods": [
+          "Golfdale-Cedarbrae-Woburn"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 48,
+        "addresses": 16,
+        "ward": "ward_03",
+        "ward_name": "Etobicoke-Lakeshore",
+        "neighbourhoods": [
+          "Etobicoke City Centre",
+          "Islington"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 46,
+        "addresses": 15,
+        "ward": "ward_10",
+        "ward_name": "Spadina-Fort York",
+        "neighbourhoods": [
+          "Harbourfront-CityPlace",
+          "St Lawrence-East Bayfront-The Islands"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 46,
+        "addresses": 14,
+        "ward": "ward_17",
+        "ward_name": "Don Valley North",
+        "neighbourhoods": [
+          "Henry Farm"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 44,
+        "addresses": 12,
+        "ward": "ward_03",
+        "ward_name": "Etobicoke-Lakeshore",
+        "neighbourhoods": [
+          "Humber Bay Shores"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 44,
+        "addresses": 7,
+        "ward": "ward_24",
+        "ward_name": "Scarborough-Guildwood",
+        "neighbourhoods": [
+          "Woburn North"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 44,
+        "addresses": 7,
+        "ward": "ward_09",
+        "ward_name": "Davenport",
+        "neighbourhoods": [
+          "Dufferin Grove",
+          "Dovercourt Village"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 44,
+        "addresses": 14,
+        "ward": "ward_03",
+        "ward_name": "Etobicoke-Lakeshore",
+        "neighbourhoods": [
+          "New Toronto"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 44,
+        "addresses": 4,
+        "ward": "ward_19",
+        "ward_name": "Beaches-East York",
+        "neighbourhoods": [
+          "Woodbine-Lumsden"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 44,
+        "addresses": 11,
+        "ward": "ward_25",
+        "ward_name": "Scarborough-Rouge Park",
+        "neighbourhoods": [
+          "West Hill"
+        ],
+        "spans_wards": true
+      },
+      {
+        "orders": 43,
+        "addresses": 7,
+        "ward": "ward_24",
+        "ward_name": "Scarborough-Guildwood",
+        "neighbourhoods": [
+          "Scarborough Village"
+        ],
+        "spans_wards": true
+      },
+      {
+        "orders": 43,
+        "addresses": 6,
+        "ward": "ward_05",
+        "ward_name": "York South-Weston",
+        "neighbourhoods": [
+          "Brookhaven-Amesbury"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 41,
+        "addresses": 6,
+        "ward": "ward_24",
+        "ward_name": "Scarborough-Guildwood",
+        "neighbourhoods": [
+          "Morningside"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 40,
+        "addresses": 13,
+        "ward": "ward_08",
+        "ward_name": "Eglinton-Lawrence",
+        "neighbourhoods": [
+          "Briar Hill-Belgravia",
+          "Forest Hill North"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 40,
+        "addresses": 15,
+        "ward": "ward_08",
+        "ward_name": "Eglinton-Lawrence",
+        "neighbourhoods": [
+          "Forest Hill North"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 40,
+        "addresses": 16,
+        "ward": "ward_10",
+        "ward_name": "Spadina-Fort York",
+        "neighbourhoods": [
+          "Fort York-Liberty Village",
+          "West Queen West"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 40,
+        "addresses": 11,
+        "ward": "ward_07",
+        "ward_name": "Humber River-Black Creek",
+        "neighbourhoods": [
+          "York University Heights"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 39,
+        "addresses": 15,
+        "ward": "ward_12",
+        "ward_name": "Toronto-St. Paul's",
+        "neighbourhoods": [
+          "Oakwood Village",
+          "Briar Hill-Belgravia"
+        ],
+        "spans_wards": true
+      },
+      {
+        "orders": 38,
+        "addresses": 16,
+        "ward": "ward_03",
+        "ward_name": "Etobicoke-Lakeshore",
+        "neighbourhoods": [
+          "Mimico-Queensway",
+          "Humber Bay Shores"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 37,
+        "addresses": 4,
+        "ward": "ward_18",
+        "ward_name": "Willowdale",
+        "neighbourhoods": [
+          "East Willowdale",
+          "Yonge-Doris"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 37,
+        "addresses": 8,
+        "ward": "ward_20",
+        "ward_name": "Scarborough Southwest",
+        "neighbourhoods": [
+          "Scarborough Village"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 37,
+        "addresses": 12,
+        "ward": "ward_03",
+        "ward_name": "Etobicoke-Lakeshore",
+        "neighbourhoods": [
+          "Long Branch"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 37,
+        "addresses": 3,
+        "ward": "ward_24",
+        "ward_name": "Scarborough-Guildwood",
+        "neighbourhoods": [
+          "Golfdale-Cedarbrae-Woburn"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 37,
+        "addresses": 7,
+        "ward": "ward_20",
+        "ward_name": "Scarborough Southwest",
+        "neighbourhoods": [
+          "Oakridge"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 36,
+        "addresses": 11,
+        "ward": "ward_16",
+        "ward_name": "Don Valley East",
+        "neighbourhoods": [
+          "Fenside-Parkwoods"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 35,
+        "addresses": 9,
+        "ward": "ward_10",
+        "ward_name": "Spadina-Fort York",
+        "neighbourhoods": [
+          "Harbourfront-CityPlace"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 35,
+        "addresses": 10,
+        "ward": "ward_11",
+        "ward_name": "University-Rosedale",
+        "neighbourhoods": [
+          "Annex"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 35,
+        "addresses": 4,
+        "ward": "ward_13",
+        "ward_name": "Toronto Centre",
+        "neighbourhoods": [
+          "Regent Park",
+          "Cabbagetown-South St.James Town"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 34,
+        "addresses": 12,
+        "ward": "ward_05",
+        "ward_name": "York South-Weston",
+        "neighbourhoods": [
+          "Beechborough-Greenbrook"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 33,
+        "addresses": 22,
+        "ward": "ward_10",
+        "ward_name": "Spadina-Fort York",
+        "neighbourhoods": [
+          "Wellington Place"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 33,
+        "addresses": 5,
+        "ward": "ward_06",
+        "ward_name": "York Centre",
+        "neighbourhoods": [
+          "York University Heights"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 33,
+        "addresses": 4,
+        "ward": "ward_20",
+        "ward_name": "Scarborough Southwest",
+        "neighbourhoods": [
+          "Clairlea-Birchmount"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 32,
+        "addresses": 15,
+        "ward": "ward_10",
+        "ward_name": "Spadina-Fort York",
+        "neighbourhoods": [
+          "Harbourfront-CityPlace",
+          "Fort York-Liberty Village",
+          "Wellington Place"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 32,
+        "addresses": 3,
+        "ward": "ward_21",
+        "ward_name": "Scarborough Centre",
+        "neighbourhoods": [
+          "Bendale South",
+          "Dorset Park"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 32,
+        "addresses": 11,
+        "ward": "ward_12",
+        "ward_name": "Toronto-St. Paul's",
+        "neighbourhoods": [
+          "Yonge-St.Clair"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 31,
+        "addresses": 13,
+        "ward": "ward_05",
+        "ward_name": "York South-Weston",
+        "neighbourhoods": [
+          "Beechborough-Greenbrook",
+          "Keelesdale-Eglinton West"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 31,
+        "addresses": 3,
+        "ward": "ward_24",
+        "ward_name": "Scarborough-Guildwood",
+        "neighbourhoods": [
+          "Scarborough Village"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 31,
+        "addresses": 6,
+        "ward": "ward_17",
+        "ward_name": "Don Valley North",
+        "neighbourhoods": [
+          "Don Valley Village"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 31,
+        "addresses": 8,
+        "ward": "ward_21",
+        "ward_name": "Scarborough Centre",
+        "neighbourhoods": [
+          "Dorset Park"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 30,
+        "addresses": 4,
+        "ward": "ward_01",
+        "ward_name": "Etobicoke North",
+        "neighbourhoods": [
+          "Willowridge-Martingrove-Richview"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 30,
+        "addresses": 5,
+        "ward": "ward_06",
+        "ward_name": "York Centre",
+        "neighbourhoods": [
+          "York University Heights",
+          "Downsview"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 30,
+        "addresses": 7,
+        "ward": "ward_05",
+        "ward_name": "York South-Weston",
+        "neighbourhoods": [
+          "Maple Leaf",
+          "Brookhaven-Amesbury"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 30,
+        "addresses": 9,
+        "ward": "ward_11",
+        "ward_name": "University-Rosedale",
+        "neighbourhoods": [
+          "Kensington-Chinatown"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 30,
+        "addresses": 7,
+        "ward": "ward_05",
+        "ward_name": "York South-Weston",
+        "neighbourhoods": [
+          "Brookhaven-Amesbury",
+          "Rustic",
+          "Maple Leaf"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 29,
+        "addresses": 9,
+        "ward": "ward_12",
+        "ward_name": "Toronto-St. Paul's",
+        "neighbourhoods": [
+          "Humewood-Cedarvale",
+          "Forest Hill North",
+          "Forest Hill South"
+        ],
+        "spans_wards": true
+      },
+      {
+        "orders": 29,
+        "addresses": 8,
+        "ward": "ward_19",
+        "ward_name": "Beaches-East York",
+        "neighbourhoods": [
+          "Woodbine Corridor"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 28,
+        "addresses": 6,
+        "ward": "ward_06",
+        "ward_name": "York Centre",
+        "neighbourhoods": [
+          "Clanton Park"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 28,
+        "addresses": 5,
+        "ward": "ward_01",
+        "ward_name": "Etobicoke North",
+        "neighbourhoods": [
+          "Mount Olive-Silverstone-Jamestown"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 28,
+        "addresses": 3,
+        "ward": "ward_07",
+        "ward_name": "Humber River-Black Creek",
+        "neighbourhoods": [
+          "Black Creek"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 28,
+        "addresses": 6,
+        "ward": "ward_01",
+        "ward_name": "Etobicoke North",
+        "neighbourhoods": [
+          "Mount Olive-Silverstone-Jamestown",
+          "West Humber-Clairville"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 27,
+        "addresses": 11,
+        "ward": "ward_16",
+        "ward_name": "Don Valley East",
+        "neighbourhoods": [
+          "Victoria Village"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 26,
+        "addresses": 5,
+        "ward": "ward_02",
+        "ward_name": "Etobicoke Centre",
+        "neighbourhoods": [
+          "Kingsview Village-The Westway"
+        ],
+        "spans_wards": true
+      },
+      {
+        "orders": 26,
+        "addresses": 6,
+        "ward": "ward_06",
+        "ward_name": "York Centre",
+        "neighbourhoods": [
+          "Oakdale-Beverley Heights"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 26,
+        "addresses": 5,
+        "ward": "ward_02",
+        "ward_name": "Etobicoke Centre",
+        "neighbourhoods": [
+          "Islington"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 26,
+        "addresses": 5,
+        "ward": "ward_21",
+        "ward_name": "Scarborough Centre",
+        "neighbourhoods": [
+          "Bendale-Glen Andrew"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 25,
+        "addresses": 10,
+        "ward": "ward_05",
+        "ward_name": "York South-Weston",
+        "neighbourhoods": [
+          "Brookhaven-Amesbury"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 25,
+        "addresses": 4,
+        "ward": "ward_16",
+        "ward_name": "Don Valley East",
+        "neighbourhoods": [
+          "Victoria Village",
+          "Wexford/Maryvale"
+        ],
+        "spans_wards": true
+      },
+      {
+        "orders": 25,
+        "addresses": 7,
+        "ward": "ward_11",
+        "ward_name": "University-Rosedale",
+        "neighbourhoods": [
+          "Rosedale-Moore Park",
+          "Annex"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 25,
+        "addresses": 10,
+        "ward": "ward_12",
+        "ward_name": "Toronto-St. Paul's",
+        "neighbourhoods": [
+          "Rosedale-Moore Park",
+          "Yonge-St.Clair"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 25,
+        "addresses": 7,
+        "ward": "ward_06",
+        "ward_name": "York Centre",
+        "neighbourhoods": [
+          "Downsview"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 25,
+        "addresses": 7,
+        "ward": "ward_06",
+        "ward_name": "York Centre",
+        "neighbourhoods": [
+          "Oakdale-Beverley Heights"
+        ],
+        "spans_wards": false
+      },
+      {
+        "orders": 16,
+        "addresses": 4,
+        "ward": "ward_05",
+        "ward_name": "York South-Weston",
+        "neighbourhoods": [
+          "Beechborough-Greenbrook"
+        ],
+        "spans_wards": false
+      }
+    ]
+  },
+  "robustness": {
+    "eps_150m": {
+      "eps_m": 150,
+      "min_samples": 25,
+      "orders": 12598,
+      "area_hotspots": 80,
+      "orders_in_area_hotspots": 4171,
+      "share_in_area_hotspots": 0.331,
+      "single_building_concentrations": 16,
+      "orders_in_single_buildings": 705,
+      "share_in_single_buildings": 0.056,
+      "hotspots_spanning_ward_boundaries": 14,
+      "area_hotspot_orders_by_ward": {
+        "ward_13": 599,
+        "ward_05": 434,
+        "ward_07": 416,
+        "ward_04": 352,
+        "ward_16": 233,
+        "ward_06": 201,
+        "ward_12": 184,
+        "ward_19": 179,
+        "ward_24": 169,
+        "ward_09": 161,
+        "ward_15": 157,
+        "ward_21": 131,
+        "ward_02": 118,
+        "ward_22": 114,
+        "ward_03": 114,
+        "ward_01": 113,
+        "ward_08": 103,
+        "ward_10": 99,
+        "ward_20": 94,
+        "ward_14": 84,
+        "ward_17": 57,
+        "ward_11": 31,
+        "ward_25": 28
+      }
+    },
+    "eps_400m": {
+      "eps_m": 400,
+      "min_samples": 25,
+      "orders": 12598,
+      "area_hotspots": 89,
+      "orders_in_area_hotspots": 9506,
+      "share_in_area_hotspots": 0.755,
+      "single_building_concentrations": 2,
+      "orders_in_single_buildings": 95,
+      "share_in_single_buildings": 0.008,
+      "hotspots_spanning_ward_boundaries": 27,
+      "area_hotspot_orders_by_ward": {
+        "ward_13": 1537,
+        "ward_07": 1095,
+        "ward_05": 712,
+        "ward_12": 698,
+        "ward_04": 658,
+        "ward_01": 540,
+        "ward_19": 489,
+        "ward_16": 460,
+        "ward_06": 447,
+        "ward_21": 439,
+        "ward_03": 360,
+        "ward_24": 339,
+        "ward_02": 306,
+        "ward_17": 238,
+        "ward_08": 200,
+        "ward_18": 187,
+        "ward_09": 178,
+        "ward_22": 178,
+        "ward_14": 132,
+        "ward_15": 126,
+        "ward_20": 124,
+        "ward_25": 63
+      }
+    }
+  },
+  "stable_top_neighbourhoods": [
+    "North St.James Town",
+    "South Parkdale",
+    "North Toronto",
+    "Humbermede",
+    "Glenfield-Jane Heights",
+    "Black Creek",
+    "Weston",
+    "Oakdale-Beverley Heights",
+    "South Eglinton-Davisville"
+  ],
+  "reading": "106 area hotspots hold 57% of eviction orders with an address; 2 single-building concentrations hold 1%. Largest: North St.James Town (Toronto Centre, 794 orders, 215 addresses); South Parkdale (Parkdale-High Park, 435 orders, 134 addresses); North Toronto (Toronto-St. Paul's, 234 orders, 72 addresses). The share inside clusters depends on eps (33% at 150 m, 76% at 400 m), so it is not a finding; the finding is which places recur: 9 of the 10 largest hotspots' neighbourhoods are hotspots at every eps.",
+  "privacy": "No coordinates, streets or addresses are written; only ward and neighbourhood names."
+}

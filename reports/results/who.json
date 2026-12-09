@@ -1,0 +1,1509 @@
+{
+  "question": "Which neighbourhood characteristics go with higher eviction-order rates?",
+  "data": {
+    "neighbourhoods": 158,
+    "with_1000_renters": 149,
+    "orders_eviction": 12598,
+    "orders_nonpayment": 8714,
+    "period": "LTB orders Jan-Jul 2026 over 2021 census renter households"
+  },
+  "spearman_eviction": [
+    {
+      "field": "renterneed",
+      "label": "Tenants in core housing need (%)",
+      "rho": 0.64,
+      "range_95": [
+        0.531,
+        0.723
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "loneparent",
+      "label": "Lone-parent households (%)",
+      "rho": 0.64,
+      "range_95": [
+        0.513,
+        0.737
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "refugees",
+      "label": "Immigrants admitted as refugees (% of pop.)",
+      "rho": 0.622,
+      "range_95": [
+        0.515,
+        0.707
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "crowded",
+      "label": "Crowded (not suitable) households (%)",
+      "rho": 0.611,
+      "range_95": [
+        0.497,
+        0.71
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "black",
+      "label": "Black (%)",
+      "rho": 0.579,
+      "range_95": [
+        0.459,
+        0.687
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "unemployment",
+      "label": "Unemployment rate (%)",
+      "rho": 0.563,
+      "range_95": [
+        0.439,
+        0.661
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "midbuild",
+      "label": "Dwellings built 1961-1980 (%)",
+      "rho": 0.554,
+      "range_95": [
+        0.411,
+        0.674
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "nodegree",
+      "label": "No certificate, diploma or degree (%)",
+      "rho": 0.536,
+      "range_95": [
+        0.413,
+        0.64
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "rentcost",
+      "label": "Median rent ($/month)",
+      "rho": -0.483,
+      "range_95": [
+        -0.605,
+        -0.329
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "oneperson",
+      "label": "One-person households (%)",
+      "rho": -0.482,
+      "range_95": [
+        -0.599,
+        -0.355
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "repairs",
+      "label": "Dwellings needing major repairs (%)",
+      "rho": 0.475,
+      "range_95": [
+        0.321,
+        0.607
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "rentburden",
+      "label": "Tenants paying 30%+ of income (%)",
+      "rho": -0.427,
+      "range_95": [
+        -0.557,
+        -0.28
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "visibleminority",
+      "label": "Visible minority (%)",
+      "rho": 0.35,
+      "range_95": [
+        0.205,
+        0.484
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "medianincome",
+      "label": "Median household income ($)",
+      "rho": -0.32,
+      "range_95": [
+        -0.449,
+        -0.171
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "subsidized",
+      "label": "Tenants in subsidised housing (%)",
+      "rho": 0.238,
+      "range_95": [
+        0.082,
+        0.393
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "young",
+      "label": "Aged 20-24 (%)",
+      "rho": 0.205,
+      "range_95": [
+        0.031,
+        0.37
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "recentimmigrants",
+      "label": "Immigrated 2016-2021 (%)",
+      "rho": 0.164,
+      "range_95": [
+        -0.008,
+        0.333
+      ],
+      "n": 149,
+      "clear": false
+    },
+    {
+      "field": "nolanguage",
+      "label": "Neither English nor French (%)",
+      "rho": 0.159,
+      "range_95": [
+        0.005,
+        0.308
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "lowincome",
+      "label": "Low income, LIM-AT (%)",
+      "rho": 0.108,
+      "range_95": [
+        -0.054,
+        0.251
+      ],
+      "n": 149,
+      "clear": false
+    },
+    {
+      "field": "renters",
+      "label": "Renter households (%)",
+      "rho": 0.054,
+      "range_95": [
+        -0.099,
+        0.204
+      ],
+      "n": 149,
+      "clear": false
+    },
+    {
+      "field": "indigenous",
+      "label": "Indigenous identity (%)",
+      "rho": 0.023,
+      "range_95": [
+        -0.137,
+        0.183
+      ],
+      "n": 149,
+      "clear": false
+    },
+    {
+      "field": "highrise",
+      "label": "Apartments in 5+ storey buildings (%)",
+      "rho": -0.021,
+      "range_95": [
+        -0.197,
+        0.143
+      ],
+      "n": 149,
+      "clear": false
+    },
+    {
+      "field": "oldbuild",
+      "label": "Dwellings built before 1961 (%)",
+      "rho": -0.014,
+      "range_95": [
+        -0.188,
+        0.166
+      ],
+      "n": 149,
+      "clear": false
+    },
+    {
+      "field": "seniors",
+      "label": "Aged 65+ (%)",
+      "rho": 0.003,
+      "range_95": [
+        -0.163,
+        0.171
+      ],
+      "n": 149,
+      "clear": false
+    },
+    {
+      "field": "nonpermanent",
+      "label": "Non-permanent residents (%)",
+      "rho": 0.002,
+      "range_95": [
+        -0.159,
+        0.175
+      ],
+      "n": 149,
+      "clear": false
+    }
+  ],
+  "spearman_nonpayment": [
+    {
+      "field": "crowded",
+      "label": "Crowded (not suitable) households (%)",
+      "rho": 0.633,
+      "range_95": [
+        0.522,
+        0.728
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "renterneed",
+      "label": "Tenants in core housing need (%)",
+      "rho": 0.62,
+      "range_95": [
+        0.513,
+        0.697
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "refugees",
+      "label": "Immigrants admitted as refugees (% of pop.)",
+      "rho": 0.61,
+      "range_95": [
+        0.496,
+        0.699
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "loneparent",
+      "label": "Lone-parent households (%)",
+      "rho": 0.6,
+      "range_95": [
+        0.474,
+        0.705
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "midbuild",
+      "label": "Dwellings built 1961-1980 (%)",
+      "rho": 0.571,
+      "range_95": [
+        0.434,
+        0.689
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "unemployment",
+      "label": "Unemployment rate (%)",
+      "rho": 0.534,
+      "range_95": [
+        0.407,
+        0.634
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "black",
+      "label": "Black (%)",
+      "rho": 0.527,
+      "range_95": [
+        0.394,
+        0.642
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "nodegree",
+      "label": "No certificate, diploma or degree (%)",
+      "rho": 0.482,
+      "range_95": [
+        0.347,
+        0.595
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "oneperson",
+      "label": "One-person households (%)",
+      "rho": -0.462,
+      "range_95": [
+        -0.578,
+        -0.335
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "repairs",
+      "label": "Dwellings needing major repairs (%)",
+      "rho": 0.418,
+      "range_95": [
+        0.263,
+        0.55
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "rentcost",
+      "label": "Median rent ($/month)",
+      "rho": -0.396,
+      "range_95": [
+        -0.535,
+        -0.234
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "rentburden",
+      "label": "Tenants paying 30%+ of income (%)",
+      "rho": -0.359,
+      "range_95": [
+        -0.497,
+        -0.203
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "visibleminority",
+      "label": "Visible minority (%)",
+      "rho": 0.354,
+      "range_95": [
+        0.202,
+        0.488
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "medianincome",
+      "label": "Median household income ($)",
+      "rho": -0.322,
+      "range_95": [
+        -0.446,
+        -0.174
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "recentimmigrants",
+      "label": "Immigrated 2016-2021 (%)",
+      "rho": 0.234,
+      "range_95": [
+        0.072,
+        0.389
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "young",
+      "label": "Aged 20-24 (%)",
+      "rho": 0.208,
+      "range_95": [
+        0.04,
+        0.374
+      ],
+      "n": 149,
+      "clear": true
+    },
+    {
+      "field": "subsidized",
+      "label": "Tenants in subsidised housing (%)",
+      "rho": 0.147,
+      "range_95": [
+        -0.023,
+        0.312
+      ],
+      "n": 149,
+      "clear": false
+    },
+    {
+      "field": "nolanguage",
+      "label": "Neither English nor French (%)",
+      "rho": 0.138,
+      "range_95": [
+        -0.024,
+        0.288
+      ],
+      "n": 149,
+      "clear": false
+    },
+    {
+      "field": "renters",
+      "label": "Renter households (%)",
+      "rho": 0.094,
+      "range_95": [
+        -0.055,
+        0.247
+      ],
+      "n": 149,
+      "clear": false
+    },
+    {
+      "field": "lowincome",
+      "label": "Low income, LIM-AT (%)",
+      "rho": 0.093,
+      "range_95": [
+        -0.065,
+        0.24
+      ],
+      "n": 149,
+      "clear": false
+    },
+    {
+      "field": "oldbuild",
+      "label": "Dwellings built before 1961 (%)",
+      "rho": -0.073,
+      "range_95": [
+        -0.241,
+        0.113
+      ],
+      "n": 149,
+      "clear": false
+    },
+    {
+      "field": "indigenous",
+      "label": "Indigenous identity (%)",
+      "rho": -0.058,
+      "range_95": [
+        -0.215,
+        0.101
+      ],
+      "n": 149,
+      "clear": false
+    },
+    {
+      "field": "nonpermanent",
+      "label": "Non-permanent residents (%)",
+      "rho": 0.057,
+      "range_95": [
+        -0.105,
+        0.223
+      ],
+      "n": 149,
+      "clear": false
+    },
+    {
+      "field": "highrise",
+      "label": "Apartments in 5+ storey buildings (%)",
+      "rho": 0.056,
+      "range_95": [
+        -0.116,
+        0.219
+      ],
+      "n": 149,
+      "clear": false
+    },
+    {
+      "field": "seniors",
+      "label": "Aged 65+ (%)",
+      "rho": 0.007,
+      "range_95": [
+        -0.157,
+        0.173
+      ],
+      "n": 149,
+      "clear": false
+    }
+  ],
+  "nb_eviction": {
+    "target": "eviction",
+    "neighbourhoods": 158,
+    "univariate": [
+      {
+        "field": "loneparent",
+        "label": "Lone-parent households (%)",
+        "irr_per_sd": 1.395,
+        "range_95": [
+          1.313,
+          1.482
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "refugees",
+        "label": "Immigrants admitted as refugees (% of pop.)",
+        "irr_per_sd": 1.369,
+        "range_95": [
+          1.284,
+          1.46
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "renterneed",
+        "label": "Tenants in core housing need (%)",
+        "irr_per_sd": 1.361,
+        "range_95": [
+          1.273,
+          1.454
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "black",
+        "label": "Black (%)",
+        "irr_per_sd": 1.358,
+        "range_95": [
+          1.275,
+          1.446
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "crowded",
+        "label": "Crowded (not suitable) households (%)",
+        "irr_per_sd": 1.347,
+        "range_95": [
+          1.259,
+          1.441
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "unemployment",
+        "label": "Unemployment rate (%)",
+        "irr_per_sd": 1.338,
+        "range_95": [
+          1.251,
+          1.431
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "nodegree",
+        "label": "No certificate, diploma or degree (%)",
+        "irr_per_sd": 1.336,
+        "range_95": [
+          1.249,
+          1.43
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "midbuild",
+        "label": "Dwellings built 1961-1980 (%)",
+        "irr_per_sd": 1.326,
+        "range_95": [
+          1.23,
+          1.429
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "repairs",
+        "label": "Dwellings needing major repairs (%)",
+        "irr_per_sd": 1.294,
+        "range_95": [
+          1.205,
+          1.389
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "rentburden",
+        "label": "Tenants paying 30%+ of income (%)",
+        "irr_per_sd": 0.782,
+        "range_95": [
+          0.726,
+          0.843
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "oneperson",
+        "label": "One-person households (%)",
+        "irr_per_sd": 0.783,
+        "range_95": [
+          0.73,
+          0.84
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "visibleminority",
+        "label": "Visible minority (%)",
+        "irr_per_sd": 1.21,
+        "range_95": [
+          1.121,
+          1.305
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "subsidized",
+        "label": "Tenants in subsidised housing (%)",
+        "irr_per_sd": 1.093,
+        "range_95": [
+          1.003,
+          1.191
+        ],
+        "p": 0.0418
+      },
+      {
+        "field": "nonpermanent",
+        "label": "Non-permanent residents (%)",
+        "irr_per_sd": 0.928,
+        "range_95": [
+          0.851,
+          1.012
+        ],
+        "p": 0.0902
+      },
+      {
+        "field": "recentimmigrants",
+        "label": "Immigrated 2016-2021 (%)",
+        "irr_per_sd": 1.064,
+        "range_95": [
+          0.975,
+          1.162
+        ],
+        "p": 0.1623
+      },
+      {
+        "field": "oldbuild",
+        "label": "Dwellings built before 1961 (%)",
+        "irr_per_sd": 0.948,
+        "range_95": [
+          0.868,
+          1.036
+        ],
+        "p": 0.2398
+      },
+      {
+        "field": "nolanguage",
+        "label": "Neither English nor French (%)",
+        "irr_per_sd": 1.043,
+        "range_95": [
+          0.953,
+          1.141
+        ],
+        "p": 0.3599
+      },
+      {
+        "field": "renters",
+        "label": "Renter households (%)",
+        "irr_per_sd": 1.036,
+        "range_95": [
+          0.955,
+          1.123
+        ],
+        "p": 0.3959
+      },
+      {
+        "field": "young",
+        "label": "Aged 20-24 (%)",
+        "irr_per_sd": 1.031,
+        "range_95": [
+          0.932,
+          1.14
+        ],
+        "p": 0.5541
+      },
+      {
+        "field": "highrise",
+        "label": "Apartments in 5+ storey buildings (%)",
+        "irr_per_sd": 0.971,
+        "range_95": [
+          0.89,
+          1.06
+        ],
+        "p": 0.5132
+      },
+      {
+        "field": "lowincome",
+        "label": "Low income, LIM-AT (%)",
+        "irr_per_sd": 1.018,
+        "range_95": [
+          0.933,
+          1.11
+        ],
+        "p": 0.6883
+      },
+      {
+        "field": "indigenous",
+        "label": "Indigenous identity (%)",
+        "irr_per_sd": 0.986,
+        "range_95": [
+          0.91,
+          1.068
+        ],
+        "p": 0.7258
+      },
+      {
+        "field": "seniors",
+        "label": "Aged 65+ (%)",
+        "irr_per_sd": 0.989,
+        "range_95": [
+          0.903,
+          1.083
+        ],
+        "p": 0.8078
+      }
+    ],
+    "multivariable": {
+      "fields": [
+        "renterneed",
+        "loneparent",
+        "unemployment",
+        "black",
+        "refugees",
+        "highrise",
+        "young",
+        "subsidized"
+      ],
+      "irr": [
+        {
+          "field": "renterneed",
+          "label": "Tenants in core housing need (%)",
+          "irr_per_sd": 1.12,
+          "range_95": [
+            1.034,
+            1.213
+          ],
+          "p": 0.0053
+        },
+        {
+          "field": "loneparent",
+          "label": "Lone-parent households (%)",
+          "irr_per_sd": 1.082,
+          "range_95": [
+            0.978,
+            1.197
+          ],
+          "p": 0.1272
+        },
+        {
+          "field": "unemployment",
+          "label": "Unemployment rate (%)",
+          "irr_per_sd": 1.05,
+          "range_95": [
+            0.948,
+            1.163
+          ],
+          "p": 0.3506
+        },
+        {
+          "field": "black",
+          "label": "Black (%)",
+          "irr_per_sd": 1.198,
+          "range_95": [
+            1.091,
+            1.316
+          ],
+          "p": 0.0002
+        },
+        {
+          "field": "refugees",
+          "label": "Immigrants admitted as refugees (% of pop.)",
+          "irr_per_sd": 1.105,
+          "range_95": [
+            1.002,
+            1.22
+          ],
+          "p": 0.0466
+        },
+        {
+          "field": "highrise",
+          "label": "Apartments in 5+ storey buildings (%)",
+          "irr_per_sd": 0.942,
+          "range_95": [
+            0.884,
+            1.003
+          ],
+          "p": 0.0621
+        },
+        {
+          "field": "young",
+          "label": "Aged 20-24 (%)",
+          "irr_per_sd": 0.968,
+          "range_95": [
+            0.907,
+            1.032
+          ],
+          "p": 0.3175
+        },
+        {
+          "field": "subsidized",
+          "label": "Tenants in subsidised housing (%)",
+          "irr_per_sd": 0.846,
+          "range_95": [
+            0.795,
+            0.901
+          ],
+          "p": 0.0
+        }
+      ],
+      "vif": {
+        "renterneed": 2.17,
+        "loneparent": 4.31,
+        "unemployment": 3.93,
+        "black": 3.69,
+        "refugees": 3.76,
+        "highrise": 1.48,
+        "young": 1.64,
+        "subsidized": 1.51
+      },
+      "alpha": 0.0828,
+      "overdispersion_lr": 532.0,
+      "overdispersion_p": 5.142320176053469e-118,
+      "mcfadden_r2": 0.093,
+      "aic": 1415.3,
+      "poisson_aic": 1945.3
+    }
+  },
+  "nb_nonpayment": {
+    "target": "nonpayment",
+    "neighbourhoods": 158,
+    "univariate": [
+      {
+        "field": "loneparent",
+        "label": "Lone-parent households (%)",
+        "irr_per_sd": 1.445,
+        "range_95": [
+          1.342,
+          1.555
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "crowded",
+        "label": "Crowded (not suitable) households (%)",
+        "irr_per_sd": 1.443,
+        "range_95": [
+          1.336,
+          1.56
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "refugees",
+        "label": "Immigrants admitted as refugees (% of pop.)",
+        "irr_per_sd": 1.441,
+        "range_95": [
+          1.335,
+          1.555
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "renterneed",
+        "label": "Tenants in core housing need (%)",
+        "irr_per_sd": 1.424,
+        "range_95": [
+          1.316,
+          1.54
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "midbuild",
+        "label": "Dwellings built 1961-1980 (%)",
+        "irr_per_sd": 1.405,
+        "range_95": [
+          1.288,
+          1.534
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "unemployment",
+        "label": "Unemployment rate (%)",
+        "irr_per_sd": 1.385,
+        "range_95": [
+          1.279,
+          1.5
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "black",
+        "label": "Black (%)",
+        "irr_per_sd": 1.383,
+        "range_95": [
+          1.281,
+          1.492
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "nodegree",
+        "label": "No certificate, diploma or degree (%)",
+        "irr_per_sd": 1.369,
+        "range_95": [
+          1.263,
+          1.484
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "repairs",
+        "label": "Dwellings needing major repairs (%)",
+        "irr_per_sd": 1.319,
+        "range_95": [
+          1.211,
+          1.436
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "oneperson",
+        "label": "One-person households (%)",
+        "irr_per_sd": 0.771,
+        "range_95": [
+          0.71,
+          0.838
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "rentburden",
+        "label": "Tenants paying 30%+ of income (%)",
+        "irr_per_sd": 0.774,
+        "range_95": [
+          0.708,
+          0.847
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "visibleminority",
+        "label": "Visible minority (%)",
+        "irr_per_sd": 1.245,
+        "range_95": [
+          1.141,
+          1.36
+        ],
+        "p": 0.0
+      },
+      {
+        "field": "recentimmigrants",
+        "label": "Immigrated 2016-2021 (%)",
+        "irr_per_sd": 1.139,
+        "range_95": [
+          1.028,
+          1.262
+        ],
+        "p": 0.0127
+      },
+      {
+        "field": "oldbuild",
+        "label": "Dwellings built before 1961 (%)",
+        "irr_per_sd": 0.915,
+        "range_95": [
+          0.824,
+          1.016
+        ],
+        "p": 0.0964
+      },
+      {
+        "field": "renters",
+        "label": "Renter households (%)",
+        "irr_per_sd": 1.075,
+        "range_95": [
+          0.978,
+          1.181
+        ],
+        "p": 0.1321
+      },
+      {
+        "field": "nolanguage",
+        "label": "Neither English nor French (%)",
+        "irr_per_sd": 1.071,
+        "range_95": [
+          0.964,
+          1.189
+        ],
+        "p": 0.2008
+      },
+      {
+        "field": "indigenous",
+        "label": "Indigenous identity (%)",
+        "irr_per_sd": 0.94,
+        "range_95": [
+          0.857,
+          1.033
+        ],
+        "p": 0.1977
+      },
+      {
+        "field": "young",
+        "label": "Aged 20-24 (%)",
+        "irr_per_sd": 1.05,
+        "range_95": [
+          0.931,
+          1.185
+        ],
+        "p": 0.4243
+      },
+      {
+        "field": "subsidized",
+        "label": "Tenants in subsidised housing (%)",
+        "irr_per_sd": 1.048,
+        "range_95": [
+          0.946,
+          1.162
+        ],
+        "p": 0.3683
+      },
+      {
+        "field": "nonpermanent",
+        "label": "Non-permanent residents (%)",
+        "irr_per_sd": 0.963,
+        "range_95": [
+          0.868,
+          1.067
+        ],
+        "p": 0.4697
+      },
+      {
+        "field": "lowincome",
+        "label": "Low income, LIM-AT (%)",
+        "irr_per_sd": 1.033,
+        "range_95": [
+          0.933,
+          1.144
+        ],
+        "p": 0.5303
+      },
+      {
+        "field": "seniors",
+        "label": "Aged 65+ (%)",
+        "irr_per_sd": 0.977,
+        "range_95": [
+          0.878,
+          1.086
+        ],
+        "p": 0.6641
+      },
+      {
+        "field": "highrise",
+        "label": "Apartments in 5+ storey buildings (%)",
+        "irr_per_sd": 1.021,
+        "range_95": [
+          0.921,
+          1.132
+        ],
+        "p": 0.6959
+      }
+    ],
+    "multivariable": {
+      "fields": [
+        "renterneed",
+        "loneparent",
+        "unemployment",
+        "black",
+        "refugees",
+        "highrise",
+        "young",
+        "subsidized"
+      ],
+      "irr": [
+        {
+          "field": "renterneed",
+          "label": "Tenants in core housing need (%)",
+          "irr_per_sd": 1.173,
+          "range_95": [
+            1.067,
+            1.289
+          ],
+          "p": 0.0009
+        },
+        {
+          "field": "loneparent",
+          "label": "Lone-parent households (%)",
+          "irr_per_sd": 1.134,
+          "range_95": [
+            1.006,
+            1.277
+          ],
+          "p": 0.0393
+        },
+        {
+          "field": "unemployment",
+          "label": "Unemployment rate (%)",
+          "irr_per_sd": 1.057,
+          "range_95": [
+            0.939,
+            1.19
+          ],
+          "p": 0.3607
+        },
+        {
+          "field": "black",
+          "label": "Black (%)",
+          "irr_per_sd": 1.184,
+          "range_95": [
+            1.062,
+            1.32
+          ],
+          "p": 0.0024
+        },
+        {
+          "field": "refugees",
+          "label": "Immigrants admitted as refugees (% of pop.)",
+          "irr_per_sd": 1.124,
+          "range_95": [
+            1.0,
+            1.264
+          ],
+          "p": 0.0498
+        },
+        {
+          "field": "highrise",
+          "label": "Apartments in 5+ storey buildings (%)",
+          "irr_per_sd": 0.998,
+          "range_95": [
+            0.926,
+            1.076
+          ],
+          "p": 0.9567
+        },
+        {
+          "field": "young",
+          "label": "Aged 20-24 (%)",
+          "irr_per_sd": 0.967,
+          "range_95": [
+            0.897,
+            1.044
+          ],
+          "p": 0.3932
+        },
+        {
+          "field": "subsidized",
+          "label": "Tenants in subsidised housing (%)",
+          "irr_per_sd": 0.766,
+          "range_95": [
+            0.71,
+            0.826
+          ],
+          "p": 0.0
+        }
+      ],
+      "vif": {
+        "renterneed": 2.17,
+        "loneparent": 4.31,
+        "unemployment": 3.93,
+        "black": 3.69,
+        "refugees": 3.76,
+        "highrise": 1.48,
+        "young": 1.64,
+        "subsidized": 1.51
+      },
+      "alpha": 0.1117,
+      "overdispersion_lr": 521.2,
+      "overdispersion_p": 1.14251063329075e-115,
+      "mcfadden_r2": 0.098,
+      "aic": 1332.3,
+      "poisson_aic": 1851.5
+    }
+  },
+  "spatial": {
+    "rate_morans_i": {
+      "I": 0.426,
+      "expected": -0.007,
+      "p_perm": 0.001,
+      "n": 149
+    },
+    "residual_morans_i": {
+      "I": 0.037,
+      "expected": -0.006,
+      "p_perm": 0.337,
+      "n": 158
+    }
+  },
+  "rent_burden_check": {
+    "rho_rentburden_young": -0.162,
+    "partial_rho_given_young": -0.408,
+    "partial_p_given_young": 0.0,
+    "partial_rho_given_young_and_need": -0.229,
+    "partial_p_given_young_and_need": 0.0049,
+    "top10_rentburden": [
+      {
+        "zone": "169",
+        "name": "Bay-Cloverhill",
+        "rentburden": 61.7,
+        "young": 22.9,
+        "eviction_rate": 7.5
+      },
+      {
+        "zone": "170",
+        "name": "Yonge-Bay Corridor",
+        "rentburden": 55.9,
+        "young": 14.4,
+        "eviction_rate": 13.8
+      },
+      {
+        "zone": "151",
+        "name": "Yonge-Doris",
+        "rentburden": 55.1,
+        "young": 6.5,
+        "eviction_rate": 7.8
+      },
+      {
+        "zone": "052",
+        "name": "Bayview Village",
+        "rentburden": 53.3,
+        "young": 6.4,
+        "eviction_rate": 16.8
+      },
+      {
+        "zone": "049",
+        "name": "Bayview Woods-Steeles",
+        "rentburden": 51.6,
+        "young": 6.2,
+        "eviction_rate": 10.9
+      },
+      {
+        "zone": "050",
+        "name": "Newtonbrook East",
+        "rentburden": 51.2,
+        "young": 7.0,
+        "eviction_rate": 12.0
+      },
+      {
+        "zone": "167",
+        "name": "Church-Wellesley",
+        "rentburden": 50.6,
+        "young": 13.5,
+        "eviction_rate": 17.7
+      },
+      {
+        "zone": "153",
+        "name": "Avondale",
+        "rentburden": 49.9,
+        "young": 6.6,
+        "eviction_rate": 10.1
+      },
+      {
+        "zone": "037",
+        "name": "Willowdale West",
+        "rentburden": 49.7,
+        "young": 7.1,
+        "eviction_rate": 9.1
+      },
+      {
+        "zone": "168",
+        "name": "Downtown Yonge East",
+        "rentburden": 49.3,
+        "young": 13.2,
+        "eviction_rate": 8.9
+      }
+    ]
+  },
+  "nia_comparison": {
+    "other": {
+      "neighbourhoods": 125,
+      "rate_per_1000": 18.7
+    },
+    "nia": {
+      "neighbourhoods": 33,
+      "rate_per_1000": 36.2
+    }
+  },
+  "higher_than_expected": [
+    {
+      "zone": "060",
+      "name": "Woodbine-Lumsden",
+      "observed": 53,
+      "expected": 20.9,
+      "ratio": 2.53
+    },
+    {
+      "zone": "152",
+      "name": "East Willowdale",
+      "observed": 57,
+      "expected": 27.4,
+      "ratio": 2.08
+    },
+    {
+      "zone": "071",
+      "name": "Cabbagetown-South St. James Town",
+      "observed": 97,
+      "expected": 46.7,
+      "ratio": 2.08
+    },
+    {
+      "zone": "013",
+      "name": "Etobicoke West Mall",
+      "observed": 117,
+      "expected": 59.5,
+      "ratio": 1.97
+    },
+    {
+      "zone": "086",
+      "name": "Roncesvalles",
+      "observed": 120,
+      "expected": 65.3,
+      "ratio": 1.84
+    },
+    {
+      "zone": "012",
+      "name": "Markland Wood",
+      "observed": 43,
+      "expected": 24.8,
+      "ratio": 1.73
+    },
+    {
+      "zone": "157",
+      "name": "Bendale South",
+      "observed": 52,
+      "expected": 30.5,
+      "ratio": 1.7
+    },
+    {
+      "zone": "064",
+      "name": "Woodbine Corridor",
+      "observed": 55,
+      "expected": 33.2,
+      "ratio": 1.66
+    },
+    {
+      "zone": "035",
+      "name": "Westminster-Branson",
+      "observed": 192,
+      "expected": 120.5,
+      "ratio": 1.59
+    },
+    {
+      "zone": "148",
+      "name": "East L'Amoreaux",
+      "observed": 67,
+      "expected": 43.1,
+      "ratio": 1.55
+    }
+  ],
+  "lower_than_expected": [
+    {
+      "zone": "021",
+      "name": "Humber Summit",
+      "observed": 18,
+      "expected": 44.5,
+      "ratio": 0.4
+    },
+    {
+      "zone": "172",
+      "name": "Dovercourt Village",
+      "observed": 21,
+      "expected": 49.6,
+      "ratio": 0.42
+    },
+    {
+      "zone": "009",
+      "name": "Edenbridge-Humber Valley",
+      "observed": 31,
+      "expected": 67.7,
+      "ratio": 0.46
+    },
+    {
+      "zone": "151",
+      "name": "Yonge-Doris",
+      "observed": 34,
+      "expected": 69.7,
+      "ratio": 0.49
+    },
+    {
+      "zone": "162",
+      "name": "West Queen West",
+      "observed": 22,
+      "expected": 43.8,
+      "ratio": 0.5
+    },
+    {
+      "zone": "008",
+      "name": "Humber Heights-Westmount",
+      "observed": 22,
+      "expected": 40.1,
+      "ratio": 0.55
+    },
+    {
+      "zone": "049",
+      "name": "Bayview Woods-Steeles",
+      "observed": 23,
+      "expected": 40.4,
+      "ratio": 0.57
+    },
+    {
+      "zone": "070",
+      "name": "South Riverdale",
+      "observed": 49,
+      "expected": 81.5,
+      "ratio": 0.6
+    },
+    {
+      "zone": "046",
+      "name": "Pleasant View",
+      "observed": 19,
+      "expected": 31.6,
+      "ratio": 0.6
+    },
+    {
+      "zone": "090",
+      "name": "Junction Area",
+      "observed": 32,
+      "expected": 53.0,
+      "ratio": 0.6
+    }
+  ],
+  "caveats": [
+    "Neighbourhood-level associations; they do not describe individual households.",
+    "2021 census shares against 2026 orders; neighbourhoods have changed since.",
+    "Orders, not filings: settled or withdrawn applications are missing.",
+    "Not causal: unmeasured factors (landlord type, building ownership) can drive both."
+  ]
+}

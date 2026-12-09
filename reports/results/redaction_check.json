@@ -1,0 +1,48 @@
+{
+  "docs": 300,
+  "seed": 11,
+  "fields_identical_pct": {
+    "outcome": 100.0,
+    "hearing": 100.0,
+    "tenantpresent": 99.7,
+    "arrears": 99.7,
+    "rent": 100.0,
+    "agi": 100.0,
+    "units": 100.0,
+    "grounds": 100.0,
+    "consent": 100.0,
+    "voidable": 100.0,
+    "maintenance": 100.0,
+    "french": 100.0
+  },
+  "fields_changed": {
+    "tenantpresent": 1,
+    "arrears": 1
+  },
+  "leaks": {
+    "person_entities_left": 1,
+    "docs_with_person_left": 1,
+    "layout_line_tags_kept": 588,
+    "party_full_names_left": 0,
+    "tenant_single_names_left": 0,
+    "docs_with_party_names_found": 282,
+    "name_shapes_left": 0,
+    "unit_ids_left": 0
+  },
+  "masked_per_doc": {
+    "party_block": 0.94,
+    "address": 0.95,
+    "unit": 1.18,
+    "tenant_mention": 2.2,
+    "landlord_mention": 1.12,
+    "person_rule": 1.64,
+    "person_ner": 3.05,
+    "person_mention": 0.93,
+    "ner_unresolved": 0.0,
+    "person_near_mask": 0.36,
+    "form_field": 0.4,
+    "citation": 0.11,
+    "tenant_schedule": 0.8
+  },
+  "reading": "Masking must not change the extraction (identical % near 100) and must leave no PERSON entity, party full name or unit id in the text the rules read. A PERSON left by spaCy's second pass is usually a false positive (a legal term or street name); it is counted, not hidden."
+}

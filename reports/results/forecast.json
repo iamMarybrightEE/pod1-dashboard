@@ -1,0 +1,672 @@
+{
+  "target": "eviction orders per ward, next 4 weeks",
+  "eviction": {
+    "weeks": 29,
+    "backtest": {
+      "origins": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "predictions": 225,
+      "scores": {
+        "last4": {
+          "mae": 11.06,
+          "rmse": 14.21,
+          "mape_pct": 19.3
+        },
+        "last8": {
+          "mae": 8.98,
+          "rmse": 11.43,
+          "mape_pct": 16.0
+        },
+        "wardmean": {
+          "mae": 9.91,
+          "rmse": 12.68,
+          "mape_pct": 17.9
+        },
+        "nbglm": {
+          "mae": 9.68,
+          "rmse": 12.02,
+          "mape_pct": 16.8
+        },
+        "gbm": {
+          "mae": 11.13,
+          "rmse": 14.01,
+          "mape_pct": 20.4
+        }
+      },
+      "best_baseline": "last8",
+      "nbglm_vs_best_baseline": {
+        "mean_abs_error_difference": 0.7,
+        "wilcoxon_p_by_origin": 0.3594
+      },
+      "interval_80_coverage": 0.649,
+      "spike": {
+        "definition": "next 4 weeks >= 1.25 x own pace over previous 12 weeks",
+        "base_rate": 0.093,
+        "brier_nbglm": 0.088,
+        "brier_climatology": 0.0846,
+        "skill_vs_climatology": -0.04
+      }
+    },
+    "nowcast": [
+      {
+        "ward": "ward_23",
+        "from_week_after": "2026-W30",
+        "expected": 18.5,
+        "range_80": [
+          13,
+          25
+        ],
+        "recent_pace_4wk": 16.7,
+        "p_spike": 0.319
+      },
+      {
+        "ward": "ward_10",
+        "from_week_after": "2026-W30",
+        "expected": 57.9,
+        "range_80": [
+          46,
+          71
+        ],
+        "recent_pace_4wk": 53.0,
+        "p_spike": 0.185
+      },
+      {
+        "ward": "ward_17",
+        "from_week_after": "2026-W30",
+        "expected": 43.4,
+        "range_80": [
+          33,
+          54
+        ],
+        "recent_pace_4wk": 40.3,
+        "p_spike": 0.183
+      },
+      {
+        "ward": "ward_18",
+        "from_week_after": "2026-W30",
+        "expected": 42.4,
+        "range_80": [
+          33,
+          53
+        ],
+        "recent_pace_4wk": 41.3,
+        "p_spike": 0.126
+      },
+      {
+        "ward": "ward_25",
+        "from_week_after": "2026-W30",
+        "expected": 25.7,
+        "range_80": [
+          19,
+          33
+        ],
+        "recent_pace_4wk": 26.0,
+        "p_spike": 0.121
+      },
+      {
+        "ward": "ward_14",
+        "from_week_after": "2026-W30",
+        "expected": 39.2,
+        "range_80": [
+          30,
+          49
+        ],
+        "recent_pace_4wk": 38.7,
+        "p_spike": 0.109
+      },
+      {
+        "ward": "ward_20",
+        "from_week_after": "2026-W30",
+        "expected": 62.4,
+        "range_80": [
+          50,
+          76
+        ],
+        "recent_pace_4wk": 60.3,
+        "p_spike": 0.103
+      },
+      {
+        "ward": "ward_01",
+        "from_week_after": "2026-W30",
+        "expected": 73.8,
+        "range_80": [
+          59,
+          89
+        ],
+        "recent_pace_4wk": 72.7,
+        "p_spike": 0.078
+      },
+      {
+        "ward": "ward_21",
+        "from_week_after": "2026-W30",
+        "expected": 66.6,
+        "range_80": [
+          53,
+          80
+        ],
+        "recent_pace_4wk": 65.7,
+        "p_spike": 0.073
+      },
+      {
+        "ward": "ward_22",
+        "from_week_after": "2026-W30",
+        "expected": 40.2,
+        "range_80": [
+          31,
+          50
+        ],
+        "recent_pace_4wk": 41.0,
+        "p_spike": 0.073
+      },
+      {
+        "ward": "ward_13",
+        "from_week_after": "2026-W30",
+        "expected": 106.5,
+        "range_80": [
+          88,
+          126
+        ],
+        "recent_pace_4wk": 103.7,
+        "p_spike": 0.069
+      },
+      {
+        "ward": "ward_08",
+        "from_week_after": "2026-W30",
+        "expected": 47.5,
+        "range_80": [
+          37,
+          59
+        ],
+        "recent_pace_4wk": 48.3,
+        "p_spike": 0.068
+      },
+      {
+        "ward": "ward_24",
+        "from_week_after": "2026-W30",
+        "expected": 62.9,
+        "range_80": [
+          50,
+          76
+        ],
+        "recent_pace_4wk": 64.0,
+        "p_spike": 0.058
+      },
+      {
+        "ward": "ward_11",
+        "from_week_after": "2026-W30",
+        "expected": 54.3,
+        "range_80": [
+          43,
+          66
+        ],
+        "recent_pace_4wk": 56.7,
+        "p_spike": 0.046
+      },
+      {
+        "ward": "ward_06",
+        "from_week_after": "2026-W30",
+        "expected": 75.5,
+        "range_80": [
+          61,
+          91
+        ],
+        "recent_pace_4wk": 77.0,
+        "p_spike": 0.042
+      },
+      {
+        "ward": "ward_16",
+        "from_week_after": "2026-W30",
+        "expected": 75.4,
+        "range_80": [
+          61,
+          91
+        ],
+        "recent_pace_4wk": 77.3,
+        "p_spike": 0.041
+      },
+      {
+        "ward": "ward_05",
+        "from_week_after": "2026-W30",
+        "expected": 114.5,
+        "range_80": [
+          94,
+          135
+        ],
+        "recent_pace_4wk": 115.0,
+        "p_spike": 0.04
+      },
+      {
+        "ward": "ward_15",
+        "from_week_after": "2026-W30",
+        "expected": 48.4,
+        "range_80": [
+          38,
+          60
+        ],
+        "recent_pace_4wk": 52.0,
+        "p_spike": 0.036
+      },
+      {
+        "ward": "ward_12",
+        "from_week_after": "2026-W30",
+        "expected": 68.7,
+        "range_80": [
+          55,
+          83
+        ],
+        "recent_pace_4wk": 72.3,
+        "p_spike": 0.028
+      },
+      {
+        "ward": "ward_04",
+        "from_week_after": "2026-W30",
+        "expected": 67.7,
+        "range_80": [
+          54,
+          82
+        ],
+        "recent_pace_4wk": 72.0,
+        "p_spike": 0.027
+      },
+      {
+        "ward": "ward_03",
+        "from_week_after": "2026-W30",
+        "expected": 64.3,
+        "range_80": [
+          51,
+          78
+        ],
+        "recent_pace_4wk": 68.3,
+        "p_spike": 0.026
+      },
+      {
+        "ward": "ward_09",
+        "from_week_after": "2026-W30",
+        "expected": 53.4,
+        "range_80": [
+          42,
+          65
+        ],
+        "recent_pace_4wk": 58.7,
+        "p_spike": 0.019
+      },
+      {
+        "ward": "ward_02",
+        "from_week_after": "2026-W30",
+        "expected": 51.7,
+        "range_80": [
+          40,
+          63
+        ],
+        "recent_pace_4wk": 57.0,
+        "p_spike": 0.018
+      },
+      {
+        "ward": "ward_19",
+        "from_week_after": "2026-W30",
+        "expected": 60.0,
+        "range_80": [
+          48,
+          73
+        ],
+        "recent_pace_4wk": 66.3,
+        "p_spike": 0.016
+      },
+      {
+        "ward": "ward_07",
+        "from_week_after": "2026-W30",
+        "expected": 128.4,
+        "range_80": [
+          106,
+          151
+        ],
+        "recent_pace_4wk": 141.0,
+        "p_spike": 0.005
+      }
+    ]
+  },
+  "nonpayment": {
+    "weeks": 29,
+    "backtest": {
+      "origins": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "predictions": 225,
+      "scores": {
+        "last4": {
+          "mae": 9.48,
+          "rmse": 11.93,
+          "mape_pct": 25.0
+        },
+        "last8": {
+          "mae": 7.93,
+          "rmse": 10.06,
+          "mape_pct": 21.3
+        },
+        "wardmean": {
+          "mae": 8.21,
+          "rmse": 10.41,
+          "mape_pct": 22.2
+        },
+        "nbglm": {
+          "mae": 7.55,
+          "rmse": 9.58,
+          "mape_pct": 20.2
+        },
+        "gbm": {
+          "mae": 9.44,
+          "rmse": 12.19,
+          "mape_pct": 24.7
+        }
+      },
+      "best_baseline": "last8",
+      "nbglm_vs_best_baseline": {
+        "mean_abs_error_difference": -0.38,
+        "wilcoxon_p_by_origin": 0.0977
+      },
+      "interval_80_coverage": 0.778,
+      "spike": {
+        "definition": "next 4 weeks >= 1.25 x own pace over previous 12 weeks",
+        "base_rate": 0.124,
+        "brier_nbglm": 0.11,
+        "brier_climatology": 0.109,
+        "skill_vs_climatology": -0.01
+      }
+    },
+    "nowcast": [
+      {
+        "ward": "ward_23",
+        "from_week_after": "2026-W30",
+        "expected": 13.6,
+        "range_80": [
+          8,
+          19
+        ],
+        "recent_pace_4wk": 12.3,
+        "p_spike": 0.306
+      },
+      {
+        "ward": "ward_10",
+        "from_week_after": "2026-W30",
+        "expected": 38.1,
+        "range_80": [
+          28,
+          49
+        ],
+        "recent_pace_4wk": 33.7,
+        "p_spike": 0.28
+      },
+      {
+        "ward": "ward_17",
+        "from_week_after": "2026-W30",
+        "expected": 29.5,
+        "range_80": [
+          21,
+          38
+        ],
+        "recent_pace_4wk": 26.7,
+        "p_spike": 0.267
+      },
+      {
+        "ward": "ward_25",
+        "from_week_after": "2026-W30",
+        "expected": 17.2,
+        "range_80": [
+          11,
+          23
+        ],
+        "recent_pace_4wk": 16.7,
+        "p_spike": 0.235
+      },
+      {
+        "ward": "ward_01",
+        "from_week_after": "2026-W30",
+        "expected": 50.9,
+        "range_80": [
+          38,
+          64
+        ],
+        "recent_pace_4wk": 47.0,
+        "p_spike": 0.219
+      },
+      {
+        "ward": "ward_20",
+        "from_week_after": "2026-W30",
+        "expected": 42.4,
+        "range_80": [
+          31,
+          54
+        ],
+        "recent_pace_4wk": 39.3,
+        "p_spike": 0.204
+      },
+      {
+        "ward": "ward_13",
+        "from_week_after": "2026-W30",
+        "expected": 72.4,
+        "range_80": [
+          56,
+          90
+        ],
+        "recent_pace_4wk": 67.0,
+        "p_spike": 0.196
+      },
+      {
+        "ward": "ward_18",
+        "from_week_after": "2026-W30",
+        "expected": 28.6,
+        "range_80": [
+          20,
+          37
+        ],
+        "recent_pace_4wk": 27.3,
+        "p_spike": 0.183
+      },
+      {
+        "ward": "ward_14",
+        "from_week_after": "2026-W30",
+        "expected": 28.5,
+        "range_80": [
+          20,
+          37
+        ],
+        "recent_pace_4wk": 28.3,
+        "p_spike": 0.148
+      },
+      {
+        "ward": "ward_24",
+        "from_week_after": "2026-W30",
+        "expected": 44.6,
+        "range_80": [
+          33,
+          56
+        ],
+        "recent_pace_4wk": 44.0,
+        "p_spike": 0.138
+      },
+      {
+        "ward": "ward_09",
+        "from_week_after": "2026-W30",
+        "expected": 33.4,
+        "range_80": [
+          24,
+          43
+        ],
+        "recent_pace_4wk": 33.3,
+        "p_spike": 0.137
+      },
+      {
+        "ward": "ward_22",
+        "from_week_after": "2026-W30",
+        "expected": 28.9,
+        "range_80": [
+          21,
+          38
+        ],
+        "recent_pace_4wk": 29.3,
+        "p_spike": 0.13
+      },
+      {
+        "ward": "ward_08",
+        "from_week_after": "2026-W30",
+        "expected": 34.1,
+        "range_80": [
+          25,
+          44
+        ],
+        "recent_pace_4wk": 35.0,
+        "p_spike": 0.11
+      },
+      {
+        "ward": "ward_16",
+        "from_week_after": "2026-W30",
+        "expected": 53.4,
+        "range_80": [
+          40,
+          67
+        ],
+        "recent_pace_4wk": 53.0,
+        "p_spike": 0.109
+      },
+      {
+        "ward": "ward_19",
+        "from_week_after": "2026-W30",
+        "expected": 37.4,
+        "range_80": [
+          27,
+          48
+        ],
+        "recent_pace_4wk": 38.0,
+        "p_spike": 0.108
+      },
+      {
+        "ward": "ward_11",
+        "from_week_after": "2026-W30",
+        "expected": 36.4,
+        "range_80": [
+          27,
+          47
+        ],
+        "recent_pace_4wk": 37.3,
+        "p_spike": 0.103
+      },
+      {
+        "ward": "ward_21",
+        "from_week_after": "2026-W30",
+        "expected": 50.5,
+        "range_80": [
+          38,
+          64
+        ],
+        "recent_pace_4wk": 51.0,
+        "p_spike": 0.1
+      },
+      {
+        "ward": "ward_05",
+        "from_week_after": "2026-W30",
+        "expected": 86.0,
+        "range_80": [
+          67,
+          106
+        ],
+        "recent_pace_4wk": 85.0,
+        "p_spike": 0.093
+      },
+      {
+        "ward": "ward_15",
+        "from_week_after": "2026-W30",
+        "expected": 34.3,
+        "range_80": [
+          25,
+          44
+        ],
+        "recent_pace_4wk": 36.7,
+        "p_spike": 0.075
+      },
+      {
+        "ward": "ward_03",
+        "from_week_after": "2026-W30",
+        "expected": 45.7,
+        "range_80": [
+          34,
+          58
+        ],
+        "recent_pace_4wk": 48.7,
+        "p_spike": 0.062
+      },
+      {
+        "ward": "ward_04",
+        "from_week_after": "2026-W30",
+        "expected": 47.2,
+        "range_80": [
+          35,
+          60
+        ],
+        "recent_pace_4wk": 50.3,
+        "p_spike": 0.061
+      },
+      {
+        "ward": "ward_06",
+        "from_week_after": "2026-W30",
+        "expected": 57.7,
+        "range_80": [
+          44,
+          72
+        ],
+        "recent_pace_4wk": 61.3,
+        "p_spike": 0.051
+      },
+      {
+        "ward": "ward_02",
+        "from_week_after": "2026-W30",
+        "expected": 37.5,
+        "range_80": [
+          27,
+          48
+        ],
+        "recent_pace_4wk": 41.3,
+        "p_spike": 0.048
+      },
+      {
+        "ward": "ward_12",
+        "from_week_after": "2026-W30",
+        "expected": 50.1,
+        "range_80": [
+          38,
+          63
+        ],
+        "recent_pace_4wk": 54.3,
+        "p_spike": 0.047
+      },
+      {
+        "ward": "ward_07",
+        "from_week_after": "2026-W30",
+        "expected": 99.3,
+        "range_80": [
+          78,
+          121
+        ],
+        "recent_pace_4wk": 110.7,
+        "p_spike": 0.016
+      }
+    ]
+  },
+  "ml_decision": "Two models were trained and validated on a rolling-origin back-test (225 ward forecasts, no look-ahead): a negative-binomial GLM (MAE 9.68) and gradient boosting (MAE 11.13). None beats the simple baseline (last8, MAE 8.98) by the 5% margin set in advance, so no learned model is claimed as an improvement; the GLM is kept for what the baseline cannot give, an 80% range and a spike probability. The brief accepts ML where it adds predictive value; here it does not yet, and the back-test reruns as data accrues."
+}

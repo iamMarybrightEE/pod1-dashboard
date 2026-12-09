@@ -1,0 +1,10 @@
+# Runtime only: what the API and the measures import.
+numpy>=1.26
+pandas>=2.2
+scipy>=1.13
+statsmodels>=0.14
+shapely>=2.0
+tzdata>=2024.1
+fastapi>=0.110
+uvicorn[standard]>=0.30
+requests>=2.32   # imported by etl.ckan when the measures load the LTB module
